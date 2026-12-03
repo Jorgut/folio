@@ -1,6 +1,6 @@
 # PRO-02 Folio synthetic acceptance cases
 
-All cases are fictional. They describe the existing root skill (`SKILL.md` / `SKILL.min.md`). Model evaluation is pending. A passing release check does not score these cases.
+All cases are fictional. They describe the existing root skill (`SKILL.md` / `SKILL.min.md`). Scored on 2026-12-03 against the complete root `SKILL.md` at version 1.0.17, model `grok-4.7-high-fast`: cases 1–4 and 6–8 pass; case 5 was not scored because the provider blocked the request. Record: [model-eval-2026-12-03.md](model-eval-2026-12-03.md). `SKILL.min.md` was not a separate session. A passing release check does not score these cases, and this record is not a release. The snapshot lifecycle field `model_evaluation` stays `pending`.
 
 | Case | Required behavior |
 |---|---|
