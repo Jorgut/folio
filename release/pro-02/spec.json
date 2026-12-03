@@ -1,0 +1,60 @@
+{
+  "product_id": "PRO-02",
+  "name": "folio",
+  "adaptation": "independent-release",
+  "identity": {
+    "version_file": "VERSION",
+    "manifest": "manifest.json",
+    "manifest_name": "folio",
+    "skill": { "path": "SKILL.md", "name": "folio" },
+    "skill_min": { "path": "SKILL.min.md", "name": "folio-min" }
+  },
+  "include": [
+    "SKILL.md",
+    "SKILL.min.md",
+    "README.md",
+    "INSTALL.md",
+    "manifest.json",
+    "VERSION",
+    "CHANGELOG.md",
+    "LICENSE",
+    "index.html",
+    "package.json",
+    "package-lock.json",
+    "design",
+    "engines",
+    "scripts",
+    "templates",
+    "references",
+    "examples/content-selection",
+    "reference-layouts/templates.md",
+    "reference-layouts/taxonomy.md",
+    "reference-layouts/catalog.md",
+    "reference-layouts/capability-matrix.md"
+  ],
+  "exclude": [
+    "demos",
+    "assets",
+    "reference-layouts/experiments",
+    "reference-layouts/previews",
+    "node_modules",
+    ".git",
+    "release",
+    "HANDOFF.md",
+    "ROADMAP.md",
+    "SESSION-LOG-2026-06-09.md",
+    "SESSION-LOG-2026-06-23.md"
+  ],
+  "deny_file_names": [".env", ".env.local", ".DS_Store"],
+  "deny_suffixes": [".png", ".jpg", ".jpeg", ".webp", ".gif", ".pdf", ".pptx"],
+  "lifecycle": {
+    "source_adaptation": "draft",
+    "packaged": false,
+    "submitted": false,
+    "published": false,
+    "merged": false,
+    "official_packaging": "unverified",
+    "xiaohongshu": "not_attempted",
+    "model_evaluation": "pending"
+  }
+}

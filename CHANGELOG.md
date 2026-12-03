@@ -4,6 +4,7 @@ All notable changes to Folio should be recorded in this file.
 
 ## Unreleased
 
+- Add a PRO-02 source snapshot check for the existing skill. It copies an allowlisted directory outside the repository and leaves version 1.0.17, packaging, submission, and publication unchanged.
 - Clarify conversational continuity: follow-up edits do not need another skill invocation; preserve accepted specifications without treating unrelated tasks or publication as implicitly authorized.
 
 - Add publication-brief confirmation before layout selection: destination, explicit page dimensions and units, type roles/sizes/units, and body columns.

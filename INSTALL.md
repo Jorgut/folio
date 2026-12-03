@@ -224,3 +224,16 @@ If you distribute Folio to another platform, keep these files together:
 - `templates/`
 
 That bundle gives the best chance of working across native skill loaders, prompt-only systems, and repo-aware coding agents.
+
+The current skill also reads `references/`, `examples/content-selection/`, and the layout documents `reference-layouts/templates.md`, `taxonomy.md`, `catalog.md`, and `capability-matrix.md`. `LICENSE`, `package.json`, and `package-lock.json` travel with the export scripts. Demos, experiments, screenshots, and session notes stay in the development repository.
+
+## 9. Independent source snapshot
+
+`release/pro-02/spec.json` is the allowlist for that source snapshot. It checks the root skill identity and refuses a lifecycle that marks the snapshot packaged, submitted, or published.
+
+```bash
+node scripts/independent-release.mjs --check
+node scripts/independent-release.mjs --stage /absolute/path/outside-this-repo
+```
+
+`--check` only reads this repository. `--stage` copies the allowlist into an empty directory outside the repository and writes `RELEASE-STATUS.json` there. Neither command changes `VERSION`, publishes, submits a channel package, or contacts Xiaohongshu. Official packaging and model evaluation remain pending. See `release/pro-02/README.md`.

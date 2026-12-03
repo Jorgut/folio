@@ -1,5 +1,13 @@
 # Folio · Session Handoff
 
+## 当前交接 / 2026-12-02
+
+- PRO-02 independent release adaptation on a branch from `7a8c2129d911cff84597230dc02369598c6712df`. The operating skill remains root `SKILL.md` / `SKILL.min.md` at version 1.0.17.
+- `release/pro-02/spec.json` allowlists the current skill files. `node scripts/independent-release.mjs --check` reads the repo. `--stage` copies that allowlist outside the product tree. Demos, experiments, and this handoff stay in the development repository.
+- Lifecycle recorded by the checker: source draft, packaged false, submitted false, published false, Xiaohongshu not attempted, official packaging unverified. `release/pro-02/acceptance-cases.md` is fictional and model evaluation is pending.
+- Measured before commit: `npm ci --ignore-scripts` exit 0; `node scripts/independent-release.mjs --check` exit 0 with 78 files at version 1.0.17; `node --test scripts/*.test.mjs` exit 0, 39 tests, 0 failures. `redapp-cli` was absent from PATH, so official channel packaging stayed unverified.
+- Registry write-back stays with the next owner. This commit is source and a pull request only.
+
 ## 当前交接 / 2026-11-02
 
 - 后续确认：完整／精简入口加入同一任务的连续迭代规则，无需重复 `/folio` 或点名；继承已确认规格并局部修改，新文章按系列／明确要求继承，丢失上下文先读项目记录。明确不承诺宿主自动加载或永久记忆，修改已发布稿不代表可再次发布；不按每轮重复检查更新。仅本地文档修改，未推送或部署。
