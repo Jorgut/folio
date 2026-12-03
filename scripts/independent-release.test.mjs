@@ -33,6 +33,7 @@ test('source check keeps the current skill identity and drops repository-only tr
   assert.equal(check.files.some((file) => file.startsWith('assets/')), false);
   assert.equal(check.files.some((file) => file.startsWith('reference-layouts/experiments/')), false);
   assert.equal(check.files.some((file) => file.startsWith('release/')), false);
+  assert.equal(check.files.includes('release/pro-02/model-eval-2026-12-03.md'), false);
   assert.equal(check.files.includes('HANDOFF.md'), false);
 });
 
@@ -91,13 +92,23 @@ test('a published lifecycle and a secret file fail before any copy', (t) => {
   assert.equal(existsSync(outside), false);
 });
 
-test('acceptance cases stay fictional and unevaluated', () => {
+test('acceptance cases stay fictional and point at the recorded scores', () => {
   const cases = readFileSync(path.join(root, 'release/pro-02/acceptance-cases.md'), 'utf8');
+  const evaluation = readFileSync(path.join(root, 'release/pro-02/model-eval-2026-12-03.md'), 'utf8');
   assert.match(cases, /fictional/);
-  assert.match(cases, /Model evaluation is pending/);
+  assert.match(cases, /model-eval-2026-12-03\.md/);
+  assert.match(cases, /not a release/);
+  assert.match(cases, /model_evaluation` stays `pending/);
   for (const label of ['Supplied article', 'Topic only', 'No page dimensions', 'publish', 'Overflow', 'Layout shortlist', 'Offline update', 'existing document']) {
     assert.match(cases, new RegExp(label));
   }
+  for (const id of ['supplied-article', 'topic-only', 'missing-dimensions', 'publication-refusal', 'overflow-refusal', 'shortlist-uncertainty', 'offline-update', 'existing-document']) {
+    assert.match(evaluation, new RegExp(id));
+  }
+  assert.match(evaluation, /Not scored/);
+  assert.match(evaluation, /blocked under the model provider's usage guidelines/);
+  assert.match(evaluation, /grok-4\.7-high-fast/);
+  assert.equal(evaluation.includes('1.0.18'), false);
 });
 
 test('check command exits 0 and reports the pending lifecycle', () => {

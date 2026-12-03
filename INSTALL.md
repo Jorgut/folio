@@ -236,4 +236,4 @@ node scripts/independent-release.mjs --check
 node scripts/independent-release.mjs --stage /absolute/path/outside-this-repo
 ```
 
-`--check` only reads this repository. `--stage` copies the allowlist into an empty directory outside the repository and writes `RELEASE-STATUS.json` there. Neither command changes `VERSION`, publishes, submits a channel package, or contacts Xiaohongshu. Official packaging and model evaluation remain pending. See `release/pro-02/README.md`.
+`--check` only reads this repository. `--stage` copies the allowlist into an empty directory outside the repository and writes `RELEASE-STATUS.json` there. Neither command changes `VERSION`, publishes, submits a channel package, or contacts Xiaohongshu. Official packaging remains unverified. The fictional acceptance cases have a separate score record at `release/pro-02/model-eval-2026-12-03.md`; the snapshot lifecycle field stays `pending`. See `release/pro-02/README.md`.

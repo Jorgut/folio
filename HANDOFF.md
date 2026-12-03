@@ -1,5 +1,10 @@
 # Folio · Session Handoff
 
+## 当前交接 / 2026-12-03
+
+- Scored the eight fictional cases in `release/pro-02/acceptance-cases.md` against the complete root `SKILL.md`. Record: `release/pro-02/model-eval-2026-12-03.md`. Model `grok-4.7-high-fast`. Seven cases pass. `overflow-refusal` was not scored: the provider blocked the request and returned no reply.
+- Version stays 1.0.17. `spec.json` keeps `model_evaluation` at `pending` because the unpublished-draft check requires that value. This is not a release. `Jorgut/product-registry` was not updated. `SKILL.min.md` was not a separate session.
+
 ## 当前交接 / 2026-12-02
 
 - PRO-02 independent release adaptation on a branch from `7a8c2129d911cff84597230dc02369598c6712df`. The operating skill remains root `SKILL.md` / `SKILL.min.md` at version 1.0.17.

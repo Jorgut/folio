@@ -4,6 +4,7 @@ All notable changes to Folio should be recorded in this file.
 
 ## Unreleased
 
+- Record the 2026-12-03 model evaluation of the eight fictional PRO-02 acceptance cases. Version 1.0.17 and the unpublished snapshot lifecycle are unchanged.
 - Add a PRO-02 source snapshot check for the existing skill. It copies an allowlisted directory outside the repository and leaves version 1.0.17, packaging, submission, and publication unchanged.
 - Clarify conversational continuity: follow-up edits do not need another skill invocation; preserve accepted specifications without treating unrelated tasks or publication as implicitly authorized.
 
