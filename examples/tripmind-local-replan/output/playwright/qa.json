@@ -1,0 +1,715 @@
+{
+  "checkedAt": "2026-12-06T10:16:31.162Z",
+  "variants": 3,
+  "viewports": [
+    1440,
+    390,
+    320
+  ],
+  "pass": true,
+  "errors": [],
+  "externalRequests": [],
+  "elapsedMs": 791,
+  "results": [
+    {
+      "width": 1440,
+      "height": 1754,
+      "overflow": false,
+      "images": [
+        {
+          "loaded": true,
+          "rect": {
+            "x": 640,
+            "y": 475.96875,
+            "width": 672,
+            "height": 466.65625,
+            "bottom": 942.625
+          }
+        },
+        {
+          "loaded": true,
+          "rect": {
+            "x": 640,
+            "y": 1007.625,
+            "width": 672,
+            "height": 466.65625,
+            "bottom": 1474.28125
+          }
+        }
+      ],
+      "blocks": {
+        "intro": "TripMind turns a vague preference into visible rules, then proposes a local change to a seven-day Northern Xinjiang plan.",
+        "why": "WHY THIS DECISIONA fresh itinerary can hide which earlier decisions survived. Showing the affected days before committing lets the traveller judge the change without giving up the original plan.",
+        "intent": "01 / INTENTStart with a preference\u201cI don\u2019t want places that feel too touristy.\u201d Open Translate from the existing plan to inspect the rules.",
+        "rules": "02 / TRANSLATEMake the rules inspectableReview lower crowds, more local experience, more nature and an unchanged budget. Confirm & replan opens the proposal; the itinerary has not yet been committed.",
+        "review": "03 / REVIEWSee what will moveThe proposal shows a sunrise on D3 and a later start with a shorter walk on D4. D1\u2013D2 and D5\u2013D7 keep their stays and transfers.",
+        "commit": "04 / DECIDEThe traveller commitsKeep current declines the proposal. Use this plan accepts it. The choice stays with the traveller rather than committing a new itinerary automatically.",
+        "scope": "D1\u2013D2 protected \u00b7 D3\u2013D4 proposed changes \u00b7 D5\u2013D7 protected",
+        "try": "TRY THE DECISIONOpen the Web prototype \u2192 Translate \u2192 Confirm & replan \u2192 compare Keep current with Use this plan.Try the prototype \u2197",
+        "boundary": "Self-initiated concept. Planning estimates, not live inventory. This fragment explains an interaction; it does not demonstrate a measured usability improvement. Images: TripMind / Altankhuu Jorgutyn. Map attribution retained in full screenshots."
+      },
+      "bodyFonts": [
+        "20px",
+        "18px",
+        "16px"
+      ],
+      "wordCount": 269,
+      "clipped": [],
+      "order": [
+        "intro",
+        "why",
+        "intent",
+        "rules",
+        "review",
+        "commit",
+        "scope",
+        "try",
+        "boundary"
+      ],
+      "cta": {
+        "x": 1086.59375,
+        "y": 1577.671875,
+        "width": 225.40625,
+        "height": 59.890625,
+        "bottom": 1637.5625
+      },
+      "ctaHref": "https://altn.vision/projects/tripmind-demo/web.html",
+      "process": [],
+      "nodes": 46,
+      "variant": "baseline",
+      "elapsedMs": 171
+    },
+    {
+      "width": 1440,
+      "height": 2016,
+      "overflow": false,
+      "images": [
+        {
+          "loaded": true,
+          "rect": {
+            "x": 640,
+            "y": 616.640625,
+            "width": 672,
+            "height": 446.515625,
+            "bottom": 1063.15625
+          }
+        },
+        {
+          "loaded": true,
+          "rect": {
+            "x": 640,
+            "y": 1165.15625,
+            "width": 672,
+            "height": 446.515625,
+            "bottom": 1611.671875
+          }
+        }
+      ],
+      "blocks": {
+        "intro": "TripMind turns a vague preference into visible rules, then proposes a local change to a seven-day Northern Xinjiang plan.",
+        "why": "WHY THIS DECISIONA fresh itinerary can hide which earlier decisions survived. Showing the affected days before committing lets the traveller judge the change without giving up the original plan.",
+        "intent": "01 / INTENTStart with a preference\u201cI don\u2019t want places that feel too touristy.\u201d Open Translate from the existing plan to inspect the rules.",
+        "rules": "02 / TRANSLATEMake the rules inspectableReview lower crowds, more local experience, more nature and an unchanged budget. Confirm & replan opens the proposal; the itinerary has not yet been committed.",
+        "review": "03 / REVIEWSee what will moveThe proposal shows a sunrise on D3 and a later start with a shorter walk on D4. D1\u2013D2 and D5\u2013D7 keep their stays and transfers.",
+        "commit": "04 / DECIDEThe traveller commitsKeep current declines the proposal. Use this plan accepts it. The choice stays with the traveller rather than committing a new itinerary automatically.",
+        "scope": "D1\u2013D2 protected \u00b7 D3\u2013D4 proposed changes \u00b7 D5\u2013D7 protected",
+        "try": "TRY THE DECISIONOpen the Web prototype \u2192 Translate \u2192 Confirm & replan \u2192 compare Keep current with Use this plan.Try the prototype \u2197",
+        "boundary": "Self-initiated concept. Planning estimates, not live inventory. This fragment explains an interaction; it does not demonstrate a measured usability improvement. Images: TripMind / Altankhuu Jorgutyn. Map attribution retained in full screenshots."
+      },
+      "bodyFonts": [
+        "20px",
+        "18px",
+        "16px"
+      ],
+      "wordCount": 273,
+      "clipped": [],
+      "order": [
+        "intro",
+        "why",
+        "intent",
+        "rules",
+        "review",
+        "commit",
+        "scope",
+        "try",
+        "boundary"
+      ],
+      "cta": {
+        "x": 1086.59375,
+        "y": 1839.3125,
+        "width": 225.40625,
+        "height": 59.890625,
+        "bottom": 1899.203125
+      },
+      "ctaHref": "https://altn.vision/projects/tripmind-demo/web.html",
+      "process": [],
+      "nodes": 47,
+      "variant": "paired",
+      "elapsedMs": 112
+    },
+    {
+      "width": 1440,
+      "height": 1877,
+      "overflow": false,
+      "images": [
+        {
+          "loaded": true,
+          "rect": {
+            "x": 128,
+            "y": 1214.671875,
+            "width": 576,
+            "height": 382.734375,
+            "bottom": 1597.40625
+          }
+        },
+        {
+          "loaded": true,
+          "rect": {
+            "x": 736,
+            "y": 1214.671875,
+            "width": 576,
+            "height": 382.734375,
+            "bottom": 1597.40625
+          }
+        }
+      ],
+      "blocks": {
+        "intro": "TripMind turns a vague preference into visible rules, then proposes a local change to a seven-day Northern Xinjiang plan.",
+        "why": "WHY THIS DECISIONA fresh itinerary can hide which earlier decisions survived. Showing the affected days before committing lets the traveller judge the change without giving up the original plan.",
+        "intent": "01 / INTENTStart with a preference\u201cI don\u2019t want places that feel too touristy.\u201d Open Translate from the existing plan to inspect the rules.",
+        "rules": "02 / TRANSLATEMake the rules inspectableReview lower crowds, more local experience, more nature and an unchanged budget. Confirm & replan opens the proposal; the itinerary has not yet been committed.",
+        "review": "03 / REVIEWSee what will moveThe proposal shows a sunrise on D3 and a later start with a shorter walk on D4. D1\u2013D2 and D5\u2013D7 keep their stays and transfers.",
+        "commit": "04 / DECIDEThe traveller commitsKeep current declines the proposal. Use this plan accepts it. The choice stays with the traveller rather than committing a new itinerary automatically.",
+        "scope": "D1\u2013D2 protected \u00b7 D3\u2013D4 proposed changes \u00b7 D5\u2013D7 protected",
+        "try": "TRY THE DECISIONOpen the Web prototype \u2192 Translate \u2192 Confirm & replan \u2192 compare Keep current with Use this plan.Try the prototype \u2197",
+        "boundary": "Self-initiated concept. Planning estimates, not live inventory. This fragment explains an interaction; it does not demonstrate a measured usability improvement. Images: TripMind / Altankhuu Jorgutyn. Map attribution retained in full screenshots."
+      },
+      "bodyFonts": [
+        "20px",
+        "18px",
+        "17px",
+        "16px"
+      ],
+      "wordCount": 292,
+      "clipped": [],
+      "order": [
+        "intro",
+        "why",
+        "intent",
+        "rules",
+        "review",
+        "commit",
+        "scope",
+        "try",
+        "boundary"
+      ],
+      "cta": {
+        "x": 1086.59375,
+        "y": 1700.796875,
+        "width": 225.40625,
+        "height": 59.890625,
+        "bottom": 1760.6875
+      },
+      "ctaHref": "https://altn.vision/projects/tripmind-demo/web.html",
+      "process": [
+        {
+          "x": 128,
+          "y": 616.640625,
+          "width": 278,
+          "height": 260.109375,
+          "bottom": 876.75
+        },
+        {
+          "x": 430,
+          "y": 616.640625,
+          "width": 278,
+          "height": 260.109375,
+          "bottom": 876.75
+        },
+        {
+          "x": 732,
+          "y": 616.640625,
+          "width": 278,
+          "height": 260.109375,
+          "bottom": 876.75
+        },
+        {
+          "x": 1034,
+          "y": 616.640625,
+          "width": 278,
+          "height": 260.109375,
+          "bottom": 876.75
+        }
+      ],
+      "nodes": 73,
+      "variant": "diagram",
+      "elapsedMs": 83
+    },
+    {
+      "width": 390,
+      "height": 2559,
+      "overflow": false,
+      "images": [
+        {
+          "loaded": true,
+          "rect": {
+            "x": 20,
+            "y": 1503.25,
+            "width": 350,
+            "height": 243.046875,
+            "bottom": 1746.296875
+          }
+        },
+        {
+          "loaded": true,
+          "rect": {
+            "x": 20,
+            "y": 1832.296875,
+            "width": 350,
+            "height": 243.046875,
+            "bottom": 2075.34375
+          }
+        }
+      ],
+      "blocks": {
+        "intro": "TripMind turns a vague preference into visible rules, then proposes a local change to a seven-day Northern Xinjiang plan.",
+        "why": "WHY THIS DECISIONA fresh itinerary can hide which earlier decisions survived. Showing the affected days before committing lets the traveller judge the change without giving up the original plan.",
+        "intent": "01 / INTENTStart with a preference\u201cI don\u2019t want places that feel too touristy.\u201d Open Translate from the existing plan to inspect the rules.",
+        "rules": "02 / TRANSLATEMake the rules inspectableReview lower crowds, more local experience, more nature and an unchanged budget. Confirm & replan opens the proposal; the itinerary has not yet been committed.",
+        "review": "03 / REVIEWSee what will moveThe proposal shows a sunrise on D3 and a later start with a shorter walk on D4. D1\u2013D2 and D5\u2013D7 keep their stays and transfers.",
+        "commit": "04 / DECIDEThe traveller commitsKeep current declines the proposal. Use this plan accepts it. The choice stays with the traveller rather than committing a new itinerary automatically.",
+        "scope": "D1\u2013D2 protected \u00b7 D3\u2013D4 proposed changes \u00b7 D5\u2013D7 protected",
+        "try": "TRY THE DECISIONOpen the Web prototype \u2192 Translate \u2192 Confirm & replan \u2192 compare Keep current with Use this plan.Try the prototype \u2197",
+        "boundary": "Self-initiated concept. Planning estimates, not live inventory. This fragment explains an interaction; it does not demonstrate a measured usability improvement. Images: TripMind / Altankhuu Jorgutyn. Map attribution retained in full screenshots."
+      },
+      "bodyFonts": [
+        "18px",
+        "17px",
+        "16px"
+      ],
+      "wordCount": 269,
+      "clipped": [],
+      "order": [
+        "intro",
+        "why",
+        "intent",
+        "rules",
+        "review",
+        "commit",
+        "scope",
+        "try",
+        "boundary"
+      ],
+      "cta": {
+        "x": 20,
+        "y": 2328.078125,
+        "width": 350,
+        "height": 58.34375,
+        "bottom": 2386.421875
+      },
+      "ctaHref": "https://altn.vision/projects/tripmind-demo/web.html",
+      "process": [],
+      "nodes": 46,
+      "variant": "baseline",
+      "elapsedMs": 75
+    },
+    {
+      "width": 390,
+      "height": 2580,
+      "overflow": false,
+      "images": [
+        {
+          "loaded": true,
+          "rect": {
+            "x": 20,
+            "y": 987.875,
+            "width": 350,
+            "height": 232.5625,
+            "bottom": 1220.4375
+          }
+        },
+        {
+          "loaded": true,
+          "rect": {
+            "x": 20,
+            "y": 1724.3125,
+            "width": 350,
+            "height": 232.5625,
+            "bottom": 1956.875
+          }
+        }
+      ],
+      "blocks": {
+        "intro": "TripMind turns a vague preference into visible rules, then proposes a local change to a seven-day Northern Xinjiang plan.",
+        "why": "WHY THIS DECISIONA fresh itinerary can hide which earlier decisions survived. Showing the affected days before committing lets the traveller judge the change without giving up the original plan.",
+        "intent": "01 / INTENTStart with a preference\u201cI don\u2019t want places that feel too touristy.\u201d Open Translate from the existing plan to inspect the rules.",
+        "rules": "02 / TRANSLATEMake the rules inspectableReview lower crowds, more local experience, more nature and an unchanged budget. Confirm & replan opens the proposal; the itinerary has not yet been committed.",
+        "review": "03 / REVIEWSee what will moveThe proposal shows a sunrise on D3 and a later start with a shorter walk on D4. D1\u2013D2 and D5\u2013D7 keep their stays and transfers.",
+        "commit": "04 / DECIDEThe traveller commitsKeep current declines the proposal. Use this plan accepts it. The choice stays with the traveller rather than committing a new itinerary automatically.",
+        "scope": "D1\u2013D2 protected \u00b7 D3\u2013D4 proposed changes \u00b7 D5\u2013D7 protected",
+        "try": "TRY THE DECISIONOpen the Web prototype \u2192 Translate \u2192 Confirm & replan \u2192 compare Keep current with Use this plan.Try the prototype \u2197",
+        "boundary": "Self-initiated concept. Planning estimates, not live inventory. This fragment explains an interaction; it does not demonstrate a measured usability improvement. Images: TripMind / Altankhuu Jorgutyn. Map attribution retained in full screenshots."
+      },
+      "bodyFonts": [
+        "18px",
+        "17px",
+        "16px"
+      ],
+      "wordCount": 273,
+      "clipped": [],
+      "order": [
+        "intro",
+        "why",
+        "intent",
+        "rules",
+        "review",
+        "commit",
+        "scope",
+        "try",
+        "boundary"
+      ],
+      "cta": {
+        "x": 20,
+        "y": 2349.109375,
+        "width": 350,
+        "height": 58.34375,
+        "bottom": 2407.453125
+      },
+      "ctaHref": "https://altn.vision/projects/tripmind-demo/web.html",
+      "process": [],
+      "nodes": 47,
+      "variant": "paired",
+      "elapsedMs": 68
+    },
+    {
+      "width": 390,
+      "height": 2985,
+      "overflow": false,
+      "images": [
+        {
+          "loaded": true,
+          "rect": {
+            "x": 20,
+            "y": 1957.875,
+            "width": 350,
+            "height": 232.5625,
+            "bottom": 2190.4375
+          }
+        },
+        {
+          "loaded": true,
+          "rect": {
+            "x": 20,
+            "y": 2268.4375,
+            "width": 350,
+            "height": 232.5625,
+            "bottom": 2501
+          }
+        }
+      ],
+      "blocks": {
+        "intro": "TripMind turns a vague preference into visible rules, then proposes a local change to a seven-day Northern Xinjiang plan.",
+        "why": "WHY THIS DECISIONA fresh itinerary can hide which earlier decisions survived. Showing the affected days before committing lets the traveller judge the change without giving up the original plan.",
+        "intent": "01 / INTENTStart with a preference\u201cI don\u2019t want places that feel too touristy.\u201d Open Translate from the existing plan to inspect the rules.",
+        "rules": "02 / TRANSLATEMake the rules inspectableReview lower crowds, more local experience, more nature and an unchanged budget. Confirm & replan opens the proposal; the itinerary has not yet been committed.",
+        "review": "03 / REVIEWSee what will moveThe proposal shows a sunrise on D3 and a later start with a shorter walk on D4. D1\u2013D2 and D5\u2013D7 keep their stays and transfers.",
+        "commit": "04 / DECIDEThe traveller commitsKeep current declines the proposal. Use this plan accepts it. The choice stays with the traveller rather than committing a new itinerary automatically.",
+        "scope": "D1\u2013D2 protected \u00b7 D3\u2013D4 proposed changes \u00b7 D5\u2013D7 protected",
+        "try": "TRY THE DECISIONOpen the Web prototype \u2192 Translate \u2192 Confirm & replan \u2192 compare Keep current with Use this plan.Try the prototype \u2197",
+        "boundary": "Self-initiated concept. Planning estimates, not live inventory. This fragment explains an interaction; it does not demonstrate a measured usability improvement. Images: TripMind / Altankhuu Jorgutyn. Map attribution retained in full screenshots."
+      },
+      "bodyFonts": [
+        "18px",
+        "17px",
+        "16px"
+      ],
+      "wordCount": 292,
+      "clipped": [],
+      "order": [
+        "intro",
+        "why",
+        "intent",
+        "rules",
+        "review",
+        "commit",
+        "scope",
+        "try",
+        "boundary"
+      ],
+      "cta": {
+        "x": 20,
+        "y": 2753.734375,
+        "width": 350,
+        "height": 58.34375,
+        "bottom": 2812.078125
+      },
+      "ctaHref": "https://altn.vision/projects/tripmind-demo/web.html",
+      "process": [
+        {
+          "x": 20,
+          "y": 599,
+          "width": 350,
+          "height": 155.265625,
+          "bottom": 754.265625
+        },
+        {
+          "x": 20,
+          "y": 774.265625,
+          "width": 350,
+          "height": 207.953125,
+          "bottom": 982.21875
+        },
+        {
+          "x": 20,
+          "y": 1002.21875,
+          "width": 350,
+          "height": 181.609375,
+          "bottom": 1183.828125
+        },
+        {
+          "x": 20,
+          "y": 1203.828125,
+          "width": 350,
+          "height": 181.609375,
+          "bottom": 1385.4375
+        }
+      ],
+      "nodes": 73,
+      "variant": "diagram",
+      "elapsedMs": 68
+    },
+    {
+      "width": 320,
+      "height": 2723,
+      "overflow": false,
+      "images": [
+        {
+          "loaded": true,
+          "rect": {
+            "x": 20,
+            "y": 1743.984375,
+            "width": 280,
+            "height": 194.4375,
+            "bottom": 1938.421875
+          }
+        },
+        {
+          "loaded": true,
+          "rect": {
+            "x": 20,
+            "y": 2024.421875,
+            "width": 280,
+            "height": 194.4375,
+            "bottom": 2218.859375
+          }
+        }
+      ],
+      "blocks": {
+        "intro": "TripMind turns a vague preference into visible rules, then proposes a local change to a seven-day Northern Xinjiang plan.",
+        "why": "WHY THIS DECISIONA fresh itinerary can hide which earlier decisions survived. Showing the affected days before committing lets the traveller judge the change without giving up the original plan.",
+        "intent": "01 / INTENTStart with a preference\u201cI don\u2019t want places that feel too touristy.\u201d Open Translate from the existing plan to inspect the rules.",
+        "rules": "02 / TRANSLATEMake the rules inspectableReview lower crowds, more local experience, more nature and an unchanged budget. Confirm & replan opens the proposal; the itinerary has not yet been committed.",
+        "review": "03 / REVIEWSee what will moveThe proposal shows a sunrise on D3 and a later start with a shorter walk on D4. D1\u2013D2 and D5\u2013D7 keep their stays and transfers.",
+        "commit": "04 / DECIDEThe traveller commitsKeep current declines the proposal. Use this plan accepts it. The choice stays with the traveller rather than committing a new itinerary automatically.",
+        "scope": "D1\u2013D2 protected \u00b7 D3\u2013D4 proposed changes \u00b7 D5\u2013D7 protected",
+        "try": "TRY THE DECISIONOpen the Web prototype \u2192 Translate \u2192 Confirm & replan \u2192 compare Keep current with Use this plan.Try the prototype \u2197",
+        "boundary": "Self-initiated concept. Planning estimates, not live inventory. This fragment explains an interaction; it does not demonstrate a measured usability improvement. Images: TripMind / Altankhuu Jorgutyn. Map attribution retained in full screenshots."
+      },
+      "bodyFonts": [
+        "18px",
+        "17px",
+        "16px"
+      ],
+      "wordCount": 269,
+      "clipped": [],
+      "order": [
+        "intro",
+        "why",
+        "intent",
+        "rules",
+        "review",
+        "commit",
+        "scope",
+        "try",
+        "boundary"
+      ],
+      "cta": {
+        "x": 20,
+        "y": 2471.59375,
+        "width": 280,
+        "height": 58.34375,
+        "bottom": 2529.9375
+      },
+      "ctaHref": "https://altn.vision/projects/tripmind-demo/web.html",
+      "process": [],
+      "nodes": 46,
+      "variant": "baseline",
+      "elapsedMs": 79
+    },
+    {
+      "width": 320,
+      "height": 2748,
+      "overflow": false,
+      "images": [
+        {
+          "loaded": true,
+          "rect": {
+            "x": 20,
+            "y": 1175.921875,
+            "width": 280,
+            "height": 186.046875,
+            "bottom": 1361.96875
+          }
+        },
+        {
+          "loaded": true,
+          "rect": {
+            "x": 20,
+            "y": 1918.53125,
+            "width": 280,
+            "height": 186.046875,
+            "bottom": 2104.578125
+          }
+        }
+      ],
+      "blocks": {
+        "intro": "TripMind turns a vague preference into visible rules, then proposes a local change to a seven-day Northern Xinjiang plan.",
+        "why": "WHY THIS DECISIONA fresh itinerary can hide which earlier decisions survived. Showing the affected days before committing lets the traveller judge the change without giving up the original plan.",
+        "intent": "01 / INTENTStart with a preference\u201cI don\u2019t want places that feel too touristy.\u201d Open Translate from the existing plan to inspect the rules.",
+        "rules": "02 / TRANSLATEMake the rules inspectableReview lower crowds, more local experience, more nature and an unchanged budget. Confirm & replan opens the proposal; the itinerary has not yet been committed.",
+        "review": "03 / REVIEWSee what will moveThe proposal shows a sunrise on D3 and a later start with a shorter walk on D4. D1\u2013D2 and D5\u2013D7 keep their stays and transfers.",
+        "commit": "04 / DECIDEThe traveller commitsKeep current declines the proposal. Use this plan accepts it. The choice stays with the traveller rather than committing a new itinerary automatically.",
+        "scope": "D1\u2013D2 protected \u00b7 D3\u2013D4 proposed changes \u00b7 D5\u2013D7 protected",
+        "try": "TRY THE DECISIONOpen the Web prototype \u2192 Translate \u2192 Confirm & replan \u2192 compare Keep current with Use this plan.Try the prototype \u2197",
+        "boundary": "Self-initiated concept. Planning estimates, not live inventory. This fragment explains an interaction; it does not demonstrate a measured usability improvement. Images: TripMind / Altankhuu Jorgutyn. Map attribution retained in full screenshots."
+      },
+      "bodyFonts": [
+        "18px",
+        "17px",
+        "16px"
+      ],
+      "wordCount": 273,
+      "clipped": [],
+      "order": [
+        "intro",
+        "why",
+        "intent",
+        "rules",
+        "review",
+        "commit",
+        "scope",
+        "try",
+        "boundary"
+      ],
+      "cta": {
+        "x": 20,
+        "y": 2496.8125,
+        "width": 280,
+        "height": 58.34375,
+        "bottom": 2555.15625
+      },
+      "ctaHref": "https://altn.vision/projects/tripmind-demo/web.html",
+      "process": [],
+      "nodes": 47,
+      "variant": "paired",
+      "elapsedMs": 66
+    },
+    {
+      "width": 320,
+      "height": 3156,
+      "overflow": false,
+      "images": [
+        {
+          "loaded": true,
+          "rect": {
+            "x": 20,
+            "y": 2202.15625,
+            "width": 280,
+            "height": 186.046875,
+            "bottom": 2388.203125
+          }
+        },
+        {
+          "loaded": true,
+          "rect": {
+            "x": 20,
+            "y": 2466.203125,
+            "width": 280,
+            "height": 186.046875,
+            "bottom": 2652.25
+          }
+        }
+      ],
+      "blocks": {
+        "intro": "TripMind turns a vague preference into visible rules, then proposes a local change to a seven-day Northern Xinjiang plan.",
+        "why": "WHY THIS DECISIONA fresh itinerary can hide which earlier decisions survived. Showing the affected days before committing lets the traveller judge the change without giving up the original plan.",
+        "intent": "01 / INTENTStart with a preference\u201cI don\u2019t want places that feel too touristy.\u201d Open Translate from the existing plan to inspect the rules.",
+        "rules": "02 / TRANSLATEMake the rules inspectableReview lower crowds, more local experience, more nature and an unchanged budget. Confirm & replan opens the proposal; the itinerary has not yet been committed.",
+        "review": "03 / REVIEWSee what will moveThe proposal shows a sunrise on D3 and a later start with a shorter walk on D4. D1\u2013D2 and D5\u2013D7 keep their stays and transfers.",
+        "commit": "04 / DECIDEThe traveller commitsKeep current declines the proposal. Use this plan accepts it. The choice stays with the traveller rather than committing a new itinerary automatically.",
+        "scope": "D1\u2013D2 protected \u00b7 D3\u2013D4 proposed changes \u00b7 D5\u2013D7 protected",
+        "try": "TRY THE DECISIONOpen the Web prototype \u2192 Translate \u2192 Confirm & replan \u2192 compare Keep current with Use this plan.Try the prototype \u2197",
+        "boundary": "Self-initiated concept. Planning estimates, not live inventory. This fragment explains an interaction; it does not demonstrate a measured usability improvement. Images: TripMind / Altankhuu Jorgutyn. Map attribution retained in full screenshots."
+      },
+      "bodyFonts": [
+        "18px",
+        "17px",
+        "16px"
+      ],
+      "wordCount": 292,
+      "clipped": [],
+      "order": [
+        "intro",
+        "why",
+        "intent",
+        "rules",
+        "review",
+        "commit",
+        "scope",
+        "try",
+        "boundary"
+      ],
+      "cta": {
+        "x": 20,
+        "y": 2904.984375,
+        "width": 280,
+        "height": 58.34375,
+        "bottom": 2963.328125
+      },
+      "ctaHref": "https://altn.vision/projects/tripmind-demo/web.html",
+      "process": [
+        {
+          "x": 20,
+          "y": 730.8125,
+          "width": 280,
+          "height": 185.15625,
+          "bottom": 915.96875
+        },
+        {
+          "x": 20,
+          "y": 935.96875,
+          "width": 280,
+          "height": 264.1875,
+          "bottom": 1200.15625
+        },
+        {
+          "x": 20,
+          "y": 1220.15625,
+          "width": 280,
+          "height": 181.609375,
+          "bottom": 1401.765625
+        },
+        {
+          "x": 20,
+          "y": 1421.765625,
+          "width": 280,
+          "height": 207.953125,
+          "bottom": 1629.71875
+        }
+      ],
+      "nodes": 73,
+      "variant": "diagram",
+      "elapsedMs": 69
+    }
+  ]
+}
