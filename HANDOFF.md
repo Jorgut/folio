@@ -1,5 +1,19 @@
 # Folio · Session Handoff
 
+## 深入核查 / 2026-12-06 / CLREQ 横排混排
+
+- Codex 继续本地 Folio 迭代；研究 §6.3.3 及相关数字／西文断行、标点、字面章节。新增 references/clreq-horizontal-mixing.md，区分草案需求、Folio 项目选择与当前 Chrome 能力，不把 0.25em、NBSP 或 nowrap 全局化。不改 altnvision、网页编辑器或导出器。
+- 新增 clreq-study 边界实验与独立证据；旧小样在 320px、模拟 200% 文字时复现保护片段溢出（340px / 280px）。最小修复是观察文本尺寸和后续字体就绪，重查软保护；同场景已通过。初版截图／QA 原样保留。
+- 最终验收：30 个混排边界观察、两组模拟 200% 文字放大，以及原五宽度 30 对文本／选择内容回归通过。qa.json / regression.json 独立保存，未覆盖初版五张截图。未测所有 NBSP 断行或所有 Unicode 禁则，未声称 CLREQ 合规认证。
+- 未推送／部署，版本仍 1.0.17 / Unreleased。其他浏览器、真实设备／浏览器缩放及平台导出不在本轮验收范围。现有 IDML 和旧交接改动继续保留。
+
+## 追加迭代 / 2026-12-06 / 中文微排版
+
+- 用户确认按文章启发补充规则与一个可验证小样；本轮仅 Codex，负责 engines/typography-engine.md、SKILL 按需入口、CHANGELOG 和 examples/chinese-microtypography。不改网站、网页编辑器、导出器，也未获本轮 GitHub 推送授权。
+- 区分视觉空隙与原文字符；加入字体字面、中文标点、局部语义断行、短尾行、光学居中和分格式验收规则。HTML 小样共享同一文字源，渐进增强可暂停，不插入普通空格、不分发品牌字体、不套固定倍率／居中偏移。
+- 独立 Chrome 实测 1440/768/760/390/320px，30 对样本文字及选择文本保持一致，无横溢出，短语保护不跨行。探针在 24px 下增加 12px（仅该环境，不是常量）。鼠标暂停和键盘恢复通过；目视复查修正了“作品集”等指定短语拆分和短尾。证据见示例 output/playwright/qa.json 与五张截图。
+- 当前仅本地未提交；版本仍 1.0.17 / Unreleased。其他浏览器、字号放大、中文竖排／蒙古文及 PPTX/PDF/Figma/InDesign 未验证；不把 HTML 表现视为这些格式已支持。原有 IDML 与旧交接内容均保留。
+
 ## 当前交接 / 2026-12-06
 
 - 当前任务：仅 Folio 的 TripMind 作品集叙事片段实验；Codex 负责 examples/tripmind-local-replan、内容选择指南与入口索引，没有代理分工。其他窗口的 UX Audit / Design Roundtrip QA 与 altnvision 不在本轮修改范围。
