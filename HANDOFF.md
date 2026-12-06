@@ -1,5 +1,13 @@
 # Folio · Session Handoff
 
+## 当前交接 / 2026-12-06
+
+- 当前任务：仅 Folio 的 TripMind 作品集叙事片段实验；Codex 负责 examples/tripmind-local-replan、内容选择指南与入口索引，没有代理分工。其他窗口的 UX Audit / Design Roundtrip QA 与 altnvision 不在本轮修改范围。
+- 仓库无 AGENTS.md；已读取全局与 long-project SOP、SKILL、局部布局指南和双栏案例板已有示例。基线采用 case-study-2-column-board，A 为逐组图文对应，B 为流程/日期范围图解；同一份核心文案和两张原型图源，保留完整截图与裁切坐标/哈希。未增加新布局编号或运行时依赖。
+- 公开案例/原型 HTTP 200；案例本地与公开 HTML 同哈希。实测 Translate 才进规则窗，Change D3–D4 进入 Agent；Use this plan 接受提案，之后未找到可见 Undo。小样不承诺 v3/Undo；源站两项 API 404 只记录，不修改源站。旧 TripMind 状态的设备信息不作为本片段事实。
+- 9 组浏览器检查通过（1440/390/320 × 基线/A/B）：图片、完整文案、无横溢出、正文不裁切；目视复核桌面/手机。A 暂推荐用于本片段，B 适合强调流程和影响范围。没有真实读者理解测试，不声称速度或成功率提升。证据与耗时详见示例 README、output/playwright/qa.json。
+- 用户已确认 A 的图文对应方向并授权 GitHub 同步；这不是读者效果验证或替换 altnvision 的授权。仅提炼可复用选择与移动端验收方法进现有 references/content-layout-selection.md；SKILL 添加按需入口，CHANGELOG 记入 Unreleased。原有 HANDOFF 历史、IDML 工作区改动均保留。版本号未提升，无网站部署。下一步为独立读者复述检查。
+
 ## 当前交接 / 2026-12-02
 
 - PRO-02 independent release adaptation on a branch from `7a8c2129d911cff84597230dc02369598c6712df`. The operating skill remains root `SKILL.md` / `SKILL.min.md` at version 1.0.17.

@@ -52,6 +52,7 @@ For a clear brief, start without a style questionnaire. Ask only about a consequ
 |---|---|
 | Confirm destination, page size, type sizes and columns | `references/publication-brief.md` |
 | Match content or design a missing layout | `references/content-layout-selection.md` |
+| Compare screenshot evidence with a diagram for one case decision | `references/content-layout-selection.md` → Case decision previews |
 | Reusable editorial/portfolio structures | Relevant heading in `reference-layouts/templates.md` |
 | Presentation composition | `engines/layout-engine.md` |
 | Style or typography changes | `design/style-guide.md`, `engines/typography-engine.md` |
