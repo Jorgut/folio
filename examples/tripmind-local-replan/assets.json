@@ -1,0 +1,30 @@
+[
+  {
+    "source": "altnvision/images/projects/tripmind-translate-stage.png",
+    "sha256": "5214a23fdef579c9c061bd2c4b94569ba797965633004293664caccdaf4881d0",
+    "size": [
+      1440,
+      1000
+    ],
+    "detail_crop_xyxy": [
+      416,
+      300,
+      1024,
+      704
+    ]
+  },
+  {
+    "source": "altnvision/images/projects/tripmind-agent-proposal.png",
+    "sha256": "1edeb10a618f5fd957690459d6be80b4501c09ec6b0db477f0b4bb67bdf2c230",
+    "size": [
+      1440,
+      1000
+    ],
+    "detail_crop_xyxy": [
+      416,
+      300,
+      1024,
+      704
+    ]
+  }
+]
