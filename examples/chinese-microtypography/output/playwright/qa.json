@@ -1,0 +1,1001 @@
+{
+  "pass": true,
+  "checkedAt": "2026-12-06T12:50:33.862Z",
+  "errors": [],
+  "external": [],
+  "results": [
+    {
+      "width": 1440,
+      "overflow": false,
+      "support": {
+        "autospace": true,
+        "strict": true,
+        "balance": true
+      },
+      "renderedAutospaceWidth": {
+        "off": 283.265625,
+        "on": 295.265625,
+        "delta": 12
+      },
+      "samples": [
+        {
+          "id": "mixed",
+          "identical": true,
+          "selectionPreserved": true,
+          "beforeLines": [
+            "用Folio整理TripMind案例，在A4页面保留14 pt正文、20 pt标题与210 ",
+            "mm页面宽度。让读者看清设计决定，而不是猜测文字之间的关系。"
+          ],
+          "afterLines": [
+            "用Folio整理TripMind案例，在A4页面保留14 pt正文、20 pt标题与",
+            "210 mm页面宽度。让读者看清设计决定，而不是猜测文字之间的关系。"
+          ],
+          "fontSize": "18px",
+          "overflow": false,
+          "protected": [
+            {
+              "text": "14 pt",
+              "lines": [
+                "14 pt"
+              ],
+              "relaxed": false
+            },
+            {
+              "text": "20 pt",
+              "lines": [
+                "20 pt"
+              ],
+              "relaxed": false
+            },
+            {
+              "text": "210 mm",
+              "lines": [
+                "210 mm"
+              ],
+              "relaxed": false
+            },
+            {
+              "text": "关系。",
+              "lines": [
+                "关系。"
+              ],
+              "relaxed": false
+            }
+          ]
+        },
+        {
+          "id": "spaces",
+          "identical": true,
+          "selectionPreserved": true,
+          "beforeLines": [
+            "用 Folio 整理 TripMind 案例，标题采用 20 pt，正文采用 14 pt。已有空格",
+            "保留，不叠加另一套脚本间距。"
+          ],
+          "afterLines": [
+            "用 Folio 整理 TripMind 案例，标题采用 20 pt，正文采用 14 pt。已有空格",
+            "保留，不叠加另一套脚本间距。"
+          ],
+          "fontSize": "18px",
+          "overflow": false,
+          "protected": [
+            {
+              "text": "20 pt",
+              "lines": [
+                "20 pt"
+              ],
+              "relaxed": false
+            },
+            {
+              "text": "14 pt",
+              "lines": [
+                "14 pt"
+              ],
+              "relaxed": false
+            }
+          ]
+        },
+        {
+          "id": "heading",
+          "identical": true,
+          "selectionPreserved": true,
+          "beforeLines": [
+            "把文章整理成作品集，让设计决定更容易被",
+            "理解。"
+          ],
+          "afterLines": [
+            "把文章整理成作品集，",
+            "让设计决定更容易被理解。"
+          ],
+          "fontSize": "30px",
+          "overflow": false,
+          "protected": [
+            {
+              "text": "作品集",
+              "lines": [
+                "作品集"
+              ],
+              "relaxed": false
+            },
+            {
+              "text": "让设计决定",
+              "lines": [
+                "让设计决定"
+              ],
+              "relaxed": false
+            }
+          ]
+        },
+        {
+          "id": "phrase",
+          "identical": true,
+          "selectionPreserved": true,
+          "beforeLines": [
+            "在Folio Studio中整理材料，用Folio Editorial Design Studio Professional ",
+            "Edition作为较长的名称示例；最后检查图注与原型入口。"
+          ],
+          "afterLines": [
+            "在Folio Studio中整理材料，用Folio Editorial Design Studio Professional ",
+            "Edition作为较长的名称示例；最后检查图注与原型入口。"
+          ],
+          "fontSize": "18px",
+          "overflow": false,
+          "protected": [
+            {
+              "text": "Folio Studio",
+              "lines": [
+                "Folio Studio"
+              ],
+              "relaxed": false
+            },
+            {
+              "text": "原型入口。",
+              "lines": [
+                "原型入口。"
+              ],
+              "relaxed": false
+            }
+          ]
+        },
+        {
+          "id": "font",
+          "identical": true,
+          "selectionPreserved": true,
+          "beforeLines": [
+            "用Folio呈现设计，用Typography解释细节。"
+          ],
+          "afterLines": [
+            "用Folio呈现设计，用Typography解释细节。"
+          ],
+          "fontSize": "26px",
+          "overflow": false,
+          "protected": []
+        },
+        {
+          "id": "punctuation",
+          "identical": true,
+          "selectionPreserved": true,
+          "beforeLines": [
+            "给设计，留一点空间。"
+          ],
+          "afterLines": [
+            "给设计，留一点空间。"
+          ],
+          "fontSize": "30px",
+          "overflow": false,
+          "protected": [
+            {
+              "text": "留一点空间。",
+              "lines": [
+                "留一点空间。"
+              ],
+              "relaxed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "overflow": false,
+      "support": {
+        "autospace": true,
+        "strict": true,
+        "balance": true
+      },
+      "renderedAutospaceWidth": {
+        "off": 283.265625,
+        "on": 295.265625,
+        "delta": 12
+      },
+      "samples": [
+        {
+          "id": "mixed",
+          "identical": true,
+          "selectionPreserved": true,
+          "beforeLines": [
+            "用Folio整理TripMind案例，在A4页面保留",
+            "14 pt正文、20 pt标题与210 mm页面宽",
+            "度。让读者看清设计决定，而不是猜测文",
+            "字之间的关系。"
+          ],
+          "afterLines": [
+            "用Folio整理TripMind案例，在A4页面保",
+            "留14 pt正文、20 pt标题与210 mm页面宽",
+            "度。让读者看清设计决定，而不是猜测文",
+            "字之间的关系。"
+          ],
+          "fontSize": "18px",
+          "overflow": false,
+          "protected": [
+            {
+              "text": "14 pt",
+              "lines": [
+                "14 pt"
+              ],
+              "relaxed": false
+            },
+            {
+              "text": "20 pt",
+              "lines": [
+                "20 pt"
+              ],
+              "relaxed": false
+            },
+            {
+              "text": "210 mm",
+              "lines": [
+                "210 mm"
+              ],
+              "relaxed": false
+            },
+            {
+              "text": "关系。",
+              "lines": [
+                "关系。"
+              ],
+              "relaxed": false
+            }
+          ]
+        },
+        {
+          "id": "spaces",
+          "identical": true,
+          "selectionPreserved": true,
+          "beforeLines": [
+            "用 Folio 整理 TripMind 案例，标题采用 20 ",
+            "pt，正文采用 14 pt。已有空格保留，不叠",
+            "加另一套脚本间距。"
+          ],
+          "afterLines": [
+            "用 Folio 整理 TripMind 案例，标题采用 ",
+            "20 pt，正文采用 14 pt。已有空格保留，不",
+            "叠加另一套脚本间距。"
+          ],
+          "fontSize": "18px",
+          "overflow": false,
+          "protected": [
+            {
+              "text": "20 pt",
+              "lines": [
+                "20 pt"
+              ],
+              "relaxed": false
+            },
+            {
+              "text": "14 pt",
+              "lines": [
+                "14 pt"
+              ],
+              "relaxed": false
+            }
+          ]
+        },
+        {
+          "id": "heading",
+          "identical": true,
+          "selectionPreserved": true,
+          "beforeLines": [
+            "把文章整理成作品集，让",
+            "设计决定更容易被理解。"
+          ],
+          "afterLines": [
+            "把文章整理成",
+            "作品集，让设计决定",
+            "更容易被理解。"
+          ],
+          "fontSize": "30px",
+          "overflow": false,
+          "protected": [
+            {
+              "text": "作品集",
+              "lines": [
+                "作品集"
+              ],
+              "relaxed": false
+            },
+            {
+              "text": "让设计决定",
+              "lines": [
+                "让设计决定"
+              ],
+              "relaxed": false
+            }
+          ]
+        },
+        {
+          "id": "phrase",
+          "identical": true,
+          "selectionPreserved": true,
+          "beforeLines": [
+            "在Folio Studio中整理材料，用Folio ",
+            "Editorial Design Studio Professional ",
+            "Edition作为较长的名称示例；最后检查图",
+            "注与原型入口。"
+          ],
+          "afterLines": [
+            "在Folio Studio中整理材料，用Folio ",
+            "Editorial Design Studio Professional ",
+            "Edition作为较长的名称示例；最后检查图",
+            "注与原型入口。"
+          ],
+          "fontSize": "18px",
+          "overflow": false,
+          "protected": [
+            {
+              "text": "Folio Studio",
+              "lines": [
+                "Folio Studio"
+              ],
+              "relaxed": false
+            },
+            {
+              "text": "原型入口。",
+              "lines": [
+                "原型入口。"
+              ],
+              "relaxed": false
+            }
+          ]
+        },
+        {
+          "id": "font",
+          "identical": true,
+          "selectionPreserved": true,
+          "beforeLines": [
+            "用Folio呈现设计，用",
+            "Typography解释细节。"
+          ],
+          "afterLines": [
+            "用Folio呈现设计，用",
+            "Typography解释细节。"
+          ],
+          "fontSize": "26px",
+          "overflow": false,
+          "protected": []
+        },
+        {
+          "id": "punctuation",
+          "identical": true,
+          "selectionPreserved": true,
+          "beforeLines": [
+            "给设计，留一点空间。"
+          ],
+          "afterLines": [
+            "给设计，留一点空间。"
+          ],
+          "fontSize": "30px",
+          "overflow": false,
+          "protected": [
+            {
+              "text": "留一点空间。",
+              "lines": [
+                "留一点空间。"
+              ],
+              "relaxed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "width": 760,
+      "overflow": false,
+      "support": {
+        "autospace": true,
+        "strict": true,
+        "balance": true
+      },
+      "renderedAutospaceWidth": {
+        "off": 283.265625,
+        "on": 295.265625,
+        "delta": 12
+      },
+      "samples": [
+        {
+          "id": "mixed",
+          "identical": true,
+          "selectionPreserved": true,
+          "beforeLines": [
+            "用Folio整理TripMind案例，在A4页面保留14 pt正文、20 pt标题与210 mm页面宽度。让读",
+            "者看清设计决定，而不是猜测文字之间的关系。"
+          ],
+          "afterLines": [
+            "用Folio整理TripMind案例，在A4页面保留14 pt正文、20 pt标题与210 mm页面宽度。让",
+            "读者看清设计决定，而不是猜测文字之间的关系。"
+          ],
+          "fontSize": "18px",
+          "overflow": false,
+          "protected": [
+            {
+              "text": "14 pt",
+              "lines": [
+                "14 pt"
+              ],
+              "relaxed": false
+            },
+            {
+              "text": "20 pt",
+              "lines": [
+                "20 pt"
+              ],
+              "relaxed": false
+            },
+            {
+              "text": "210 mm",
+              "lines": [
+                "210 mm"
+              ],
+              "relaxed": false
+            },
+            {
+              "text": "关系。",
+              "lines": [
+                "关系。"
+              ],
+              "relaxed": false
+            }
+          ]
+        },
+        {
+          "id": "spaces",
+          "identical": true,
+          "selectionPreserved": true,
+          "beforeLines": [
+            "用 Folio 整理 TripMind 案例，标题采用 20 pt，正文采用 14 pt。已有空格保留，不叠加另",
+            "一套脚本间距。"
+          ],
+          "afterLines": [
+            "用 Folio 整理 TripMind 案例，标题采用 20 pt，正文采用 14 pt。已有空格保留，不叠加另",
+            "一套脚本间距。"
+          ],
+          "fontSize": "18px",
+          "overflow": false,
+          "protected": [
+            {
+              "text": "20 pt",
+              "lines": [
+                "20 pt"
+              ],
+              "relaxed": false
+            },
+            {
+              "text": "14 pt",
+              "lines": [
+                "14 pt"
+              ],
+              "relaxed": false
+            }
+          ]
+        },
+        {
+          "id": "heading",
+          "identical": true,
+          "selectionPreserved": true,
+          "beforeLines": [
+            "把文章整理成作品集，让设计决定更容易被理解。"
+          ],
+          "afterLines": [
+            "把文章整理成作品集，让设计决定更容易被理解。"
+          ],
+          "fontSize": "28px",
+          "overflow": false,
+          "protected": [
+            {
+              "text": "作品集",
+              "lines": [
+                "作品集"
+              ],
+              "relaxed": false
+            },
+            {
+              "text": "让设计决定",
+              "lines": [
+                "让设计决定"
+              ],
+              "relaxed": false
+            }
+          ]
+        },
+        {
+          "id": "phrase",
+          "identical": true,
+          "selectionPreserved": true,
+          "beforeLines": [
+            "在Folio Studio中整理材料，用Folio Editorial Design Studio Professional Edition作为较长的",
+            "名称示例；最后检查图注与原型入口。"
+          ],
+          "afterLines": [
+            "在Folio Studio中整理材料，用Folio Editorial Design Studio Professional Edition作为较长",
+            "的名称示例；最后检查图注与原型入口。"
+          ],
+          "fontSize": "18px",
+          "overflow": false,
+          "protected": [
+            {
+              "text": "Folio Studio",
+              "lines": [
+                "Folio Studio"
+              ],
+              "relaxed": false
+            },
+            {
+              "text": "原型入口。",
+              "lines": [
+                "原型入口。"
+              ],
+              "relaxed": false
+            }
+          ]
+        },
+        {
+          "id": "font",
+          "identical": true,
+          "selectionPreserved": true,
+          "beforeLines": [
+            "用Folio呈现设计，用Typography解释细节。"
+          ],
+          "afterLines": [
+            "用Folio呈现设计，用Typography解释细节。"
+          ],
+          "fontSize": "25px",
+          "overflow": false,
+          "protected": []
+        },
+        {
+          "id": "punctuation",
+          "identical": true,
+          "selectionPreserved": true,
+          "beforeLines": [
+            "给设计，留一点空间。"
+          ],
+          "afterLines": [
+            "给设计，留一点空间。"
+          ],
+          "fontSize": "28px",
+          "overflow": false,
+          "protected": [
+            {
+              "text": "留一点空间。",
+              "lines": [
+                "留一点空间。"
+              ],
+              "relaxed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "support": {
+        "autospace": true,
+        "strict": true,
+        "balance": true
+      },
+      "renderedAutospaceWidth": {
+        "off": 283.265625,
+        "on": 295.265625,
+        "delta": 12
+      },
+      "samples": [
+        {
+          "id": "mixed",
+          "identical": true,
+          "selectionPreserved": true,
+          "beforeLines": [
+            "用Folio整理TripMind案例，在A4页面保留14 ",
+            "pt正文、20 pt标题与210 mm页面宽度。让",
+            "读者看清设计决定，而不是猜测文字之间的",
+            "关系。"
+          ],
+          "afterLines": [
+            "用Folio整理TripMind案例，在A4页面保留",
+            "14 pt正文、20 pt标题与210 mm页面宽",
+            "度。让读者看清设计决定，而不是猜测文字",
+            "之间的关系。"
+          ],
+          "fontSize": "18px",
+          "overflow": false,
+          "protected": [
+            {
+              "text": "14 pt",
+              "lines": [
+                "14 pt"
+              ],
+              "relaxed": false
+            },
+            {
+              "text": "20 pt",
+              "lines": [
+                "20 pt"
+              ],
+              "relaxed": false
+            },
+            {
+              "text": "210 mm",
+              "lines": [
+                "210 mm"
+              ],
+              "relaxed": false
+            },
+            {
+              "text": "关系。",
+              "lines": [
+                "关系。"
+              ],
+              "relaxed": false
+            }
+          ]
+        },
+        {
+          "id": "spaces",
+          "identical": true,
+          "selectionPreserved": true,
+          "beforeLines": [
+            "用 Folio 整理 TripMind 案例，标题采用 20 ",
+            "pt，正文采用 14 pt。已有空格保留，不叠加",
+            "另一套脚本间距。"
+          ],
+          "afterLines": [
+            "用 Folio 整理 TripMind 案例，标题采用 ",
+            "20 pt，正文采用 14 pt。已有空格保留，不",
+            "叠加另一套脚本间距。"
+          ],
+          "fontSize": "18px",
+          "overflow": false,
+          "protected": [
+            {
+              "text": "20 pt",
+              "lines": [
+                "20 pt"
+              ],
+              "relaxed": false
+            },
+            {
+              "text": "14 pt",
+              "lines": [
+                "14 pt"
+              ],
+              "relaxed": false
+            }
+          ]
+        },
+        {
+          "id": "heading",
+          "identical": true,
+          "selectionPreserved": true,
+          "beforeLines": [
+            "把文章整理成作品集，让设",
+            "计决定更容易被理解。"
+          ],
+          "afterLines": [
+            "把文章整理成作品集，",
+            "让设计决定更容易被理解。"
+          ],
+          "fontSize": "28px",
+          "overflow": false,
+          "protected": [
+            {
+              "text": "作品集",
+              "lines": [
+                "作品集"
+              ],
+              "relaxed": false
+            },
+            {
+              "text": "让设计决定",
+              "lines": [
+                "让设计决定"
+              ],
+              "relaxed": false
+            }
+          ]
+        },
+        {
+          "id": "phrase",
+          "identical": true,
+          "selectionPreserved": true,
+          "beforeLines": [
+            "在Folio Studio中整理材料，用Folio Editorial ",
+            "Design Studio Professional Edition作为较长",
+            "的名称示例；最后检查图注与原型入口。"
+          ],
+          "afterLines": [
+            "在Folio Studio中整理材料，用Folio ",
+            "Editorial Design Studio Professional Edition",
+            "作为较长的名称示例；最后检查图注与",
+            "原型入口。"
+          ],
+          "fontSize": "18px",
+          "overflow": false,
+          "protected": [
+            {
+              "text": "Folio Studio",
+              "lines": [
+                "Folio Studio"
+              ],
+              "relaxed": false
+            },
+            {
+              "text": "原型入口。",
+              "lines": [
+                "原型入口。"
+              ],
+              "relaxed": false
+            }
+          ]
+        },
+        {
+          "id": "font",
+          "identical": true,
+          "selectionPreserved": true,
+          "beforeLines": [
+            "用Folio呈现设计，用",
+            "Typography解释细节。"
+          ],
+          "afterLines": [
+            "用Folio呈现设计，用",
+            "Typography解释细节。"
+          ],
+          "fontSize": "25px",
+          "overflow": false,
+          "protected": []
+        },
+        {
+          "id": "punctuation",
+          "identical": true,
+          "selectionPreserved": true,
+          "beforeLines": [
+            "给设计，留一点空间。"
+          ],
+          "afterLines": [
+            "给设计，留一点空间。"
+          ],
+          "fontSize": "28px",
+          "overflow": false,
+          "protected": [
+            {
+              "text": "留一点空间。",
+              "lines": [
+                "留一点空间。"
+              ],
+              "relaxed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "overflow": false,
+      "support": {
+        "autospace": true,
+        "strict": true,
+        "balance": true
+      },
+      "renderedAutospaceWidth": {
+        "off": 283.265625,
+        "on": 295.265625,
+        "delta": 12
+      },
+      "samples": [
+        {
+          "id": "mixed",
+          "identical": true,
+          "selectionPreserved": true,
+          "beforeLines": [
+            "用Folio整理TripMind案例，在A4页",
+            "面保留14 pt正文、20 pt标题与210 ",
+            "mm页面宽度。让读者看清设计决",
+            "定，而不是猜测文字之间的关系。"
+          ],
+          "afterLines": [
+            "用Folio整理TripMind案例，在A4",
+            "页面保留14 pt正文、20 pt标题与",
+            "210 mm页面宽度。让读者看清设",
+            "计决定，而不是猜测文字之间的",
+            "关系。"
+          ],
+          "fontSize": "18px",
+          "overflow": false,
+          "protected": [
+            {
+              "text": "14 pt",
+              "lines": [
+                "14 pt"
+              ],
+              "relaxed": false
+            },
+            {
+              "text": "20 pt",
+              "lines": [
+                "20 pt"
+              ],
+              "relaxed": false
+            },
+            {
+              "text": "210 mm",
+              "lines": [
+                "210 mm"
+              ],
+              "relaxed": false
+            },
+            {
+              "text": "关系。",
+              "lines": [
+                "关系。"
+              ],
+              "relaxed": false
+            }
+          ]
+        },
+        {
+          "id": "spaces",
+          "identical": true,
+          "selectionPreserved": true,
+          "beforeLines": [
+            "用 Folio 整理 TripMind 案例，标题",
+            "采用 20 pt，正文采用 14 pt。已有",
+            "空格保留，不叠加另一套脚本间",
+            "距。"
+          ],
+          "afterLines": [
+            "用 Folio 整理 TripMind 案例，标题",
+            "采用 20 pt，正文采用 14 pt。已有",
+            "空格保留，不叠加另一套脚本间",
+            "距。"
+          ],
+          "fontSize": "18px",
+          "overflow": false,
+          "protected": [
+            {
+              "text": "20 pt",
+              "lines": [
+                "20 pt"
+              ],
+              "relaxed": false
+            },
+            {
+              "text": "14 pt",
+              "lines": [
+                "14 pt"
+              ],
+              "relaxed": false
+            }
+          ]
+        },
+        {
+          "id": "heading",
+          "identical": true,
+          "selectionPreserved": true,
+          "beforeLines": [
+            "把文章整理成作品集，",
+            "让设计决定更容易被理",
+            "解。"
+          ],
+          "afterLines": [
+            "把文章整理成",
+            "作品集，让设计决定",
+            "更容易被理解。"
+          ],
+          "fontSize": "28px",
+          "overflow": false,
+          "protected": [
+            {
+              "text": "作品集",
+              "lines": [
+                "作品集"
+              ],
+              "relaxed": false
+            },
+            {
+              "text": "让设计决定",
+              "lines": [
+                "让设计决定"
+              ],
+              "relaxed": false
+            }
+          ]
+        },
+        {
+          "id": "phrase",
+          "identical": true,
+          "selectionPreserved": true,
+          "beforeLines": [
+            "在Folio Studio中整理材料，用Folio ",
+            "Editorial Design Studio ",
+            "Professional Edition作为较长的名",
+            "称示例；最后检查图注与原型入",
+            "口。"
+          ],
+          "afterLines": [
+            "在Folio Studio中整理材料，用",
+            "Folio Editorial Design Studio ",
+            "Professional Edition作为较长的名",
+            "称示例；最后检查图注与",
+            "原型入口。"
+          ],
+          "fontSize": "18px",
+          "overflow": false,
+          "protected": [
+            {
+              "text": "Folio Studio",
+              "lines": [
+                "Folio Studio"
+              ],
+              "relaxed": false
+            },
+            {
+              "text": "原型入口。",
+              "lines": [
+                "原型入口。"
+              ],
+              "relaxed": false
+            }
+          ]
+        },
+        {
+          "id": "font",
+          "identical": true,
+          "selectionPreserved": true,
+          "beforeLines": [
+            "用Folio呈现设计，用",
+            "Typography解释细节。"
+          ],
+          "afterLines": [
+            "用Folio呈现设计，用",
+            "Typography解释细节。"
+          ],
+          "fontSize": "25px",
+          "overflow": false,
+          "protected": []
+        },
+        {
+          "id": "punctuation",
+          "identical": true,
+          "selectionPreserved": true,
+          "beforeLines": [
+            "给设计，留一点空",
+            "间。"
+          ],
+          "afterLines": [
+            "给设计，",
+            "留一点空间。"
+          ],
+          "fontSize": "28px",
+          "overflow": false,
+          "protected": [
+            {
+              "text": "留一点空间。",
+              "lines": [
+                "留一点空间。"
+              ],
+              "relaxed": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
