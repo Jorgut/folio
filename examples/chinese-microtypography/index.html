@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><title>Folio · 中文微排版对照</title>
+<style>
+:root{--paper:#f6f3eb;--ink:#24352f;--muted:#59685f;--rule:#c9cec4;--accent:#93462f;--gutter:24px}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}main{max-width:1248px;padding:48px 32px;margin:auto}header{max-width:880px}h1,h2,h3,p{margin:0}h1{font-size:38px;line-height:1.3;letter-spacing:-.02em;margin:12px 0 20px}h2{font-size:24px;line-height:1.4}h3{font-size:14px;font-weight:600;color:var(--muted);margin-bottom:14px}.eyebrow{color:var(--accent);font-size:13px;letter-spacing:.06em;font-weight:700}.intro{color:var(--muted);max-width:700px}button,a:focus-visible{outline-offset:5px}button{font:inherit;background:var(--ink);color:#fff;border:1px solid var(--ink);padding:10px 18px;min-height:44px;cursor:pointer}.toolbar{display:flex;align-items:center;gap:20px;flex-wrap:wrap;border-block:1px solid var(--rule);padding:20px 0;margin:32px 0 20px}.status{font-size:14px;color:var(--muted)}.columns{display:grid;grid-template-columns:1fr 1fr;gap:var(--gutter)}.panel{min-width:0}.panel>p{font-size:15px;color:var(--muted);margin:10px 0 24px}.sample{border-top:1px solid var(--rule);padding:24px 0;min-width:0}.text{font-size:18px;line-height:1.7;word-break:normal;overflow-wrap:normal;text-autospace:no-autospace;line-break:auto}.heading-text{font-size:30px;font-weight:600;line-height:1.45}.enhanced.enabled .text{text-autospace:normal;line-break:strict}.enhanced.enabled .heading-text{text-wrap:balance}.enhanced.enabled .keep{white-space:nowrap}.enhanced.enabled .keep.allow-wrap{white-space:normal}.font-example{font-family:Georgia,"Songti SC","Noto Serif CJK SC",serif;font-size:26px}.optical{text-align:center;padding:16px 4px;border-block:1px dashed var(--rule)}.note{font-size:14px;color:var(--muted);margin-top:12px}.code{font:15px/1.7 ui-monospace,monospace;overflow-wrap:anywhere;white-space:pre-wrap}.notes{border-top:2px solid var(--ink);margin-top:32px;padding-top:24px}.notes p{margin:16px 0}.notes a{color:var(--accent);text-underline-offset:4px}.warning{font-size:15px;color:var(--muted)}
+@media(max-width:760px){main{padding:28px 20px}h1{font-size:30px}.columns{grid-template-columns:1fr}.panel+.panel{border-top:2px solid var(--ink);padding-top:24px}.heading-text{font-size:28px}.font-example{font-size:25px}.toolbar{gap:12px}.text{font-size:18px}.heading-text{font-size:28px}.font-example{font-size:25px}}
+</style></head>
+<body><main><header><span class="eyebrow">FOLIO / MICROTYPOGRAPHY</span><h1>不改原文，也能整理文字的节奏。</h1><p class="intro">同一份中文、英文与数字，比较原始排印和渐进增强。观察混排间距、标题断行、短语保护与字体字面；不将苹果的定制字体或固定偏移当作通用方案。</p></header>
+<div class="toolbar"><button id="toggle" type="button" aria-pressed="true">暂停增强</button><span id="support" class="status" role="status"></span></div>
+<noscript>此对照实验需要 JavaScript 生成同源文本；启用后可查看两组样本。规则文档不依赖脚本。</noscript>
+<div class="columns"><section class="panel baseline" aria-labelledby="before"><h2 id="before">基线 · 显式关闭自动空隙</h2><p>用于控制变量，不代表所有浏览器的默认效果。</p><div id="baseline"></div></section><section class="panel enhanced enabled" aria-labelledby="after"><h2 id="after">增强 · 排版层处理</h2><p>原文相同；短语保护与平衡断行只针对指定样本。</p><div id="enhanced"></div></section></div>
+<section class="notes"><h2>看什么，哪些不自动处理？</h2><p>中西文空隙由浏览器排版，不往原文批量插入普通空格；已有的空格保持原样。产品名和数值单位仅保护短组合，长名称保留自然断行。字体样本保留同一字号，不自动把英文放大。</p><p>最后的居中标题刻意没有统一位移：标点宽度、字体和实际换行都会影响视觉中心，应逐案检查。这里没有仿制字体、全角转半角或批量标点悬挂。</p><p class="warning">这是简体中文横排的 HTML 示例，不证明中文竖排、蒙古文、PPTX、PDF 或其他浏览器已获得相同效果。CSS 不受支持时正常阅读回退，不伪称优化已生效。</p><p><a href="README.md">规则、验证记录与限制</a> · <a href="https://www.w3.org/TR/clreq/">中文排版需求</a> · <a href="https://drafts.csswg.org/css-text-4/#text-autospace-property">CSS Text 规范</a></p></section></main>
+<script>
+const samples=[
+ {id:'mixed',label:'01 / 中文与英文、数字',text:'用Folio整理TripMind案例，在A4页面保留14 pt正文、20 pt标题与210 mm页面宽度。让读者看清设计决定，而不是猜测文字之间的关系。',keep:['14 pt','20 pt','210 mm','关系。']},
+ {id:'spaces',label:'02 / 已有空格的稿件',text:'用 Folio 整理 TripMind 案例，标题采用 20 pt，正文采用 14 pt。已有空格保留，不叠加另一套脚本间距。',keep:['20 pt','14 pt']},
+ {id:'heading',label:'03 / 短标题的断行',text:'把文章整理成作品集，让设计决定更容易被理解。',style:'heading-text',keep:['作品集','让设计决定']},
+ {id:'phrase',label:'04 / 指定短语与长名称',text:'在Folio Studio中整理材料，用Folio Editorial Design Studio Professional Edition作为较长的名称示例；最后检查图注与原型入口。',keep:['Folio Studio','原型入口。']},
+ {id:'font',label:'05 / 同字号的中西文字面',text:'用Folio呈现设计，用Typography解释细节。',style:'font-example'},
+ {id:'punctuation',label:'06 / 光学居中须逐案判断',text:'给设计，留一点空间。',style:'heading-text optical',keep:['留一点空间。']}
+];
+function render(target,enhanced){
+ for(const s of samples){const section=document.createElement('section');section.className='sample';section.dataset.id=s.id;
+ const label=document.createElement('h3');label.textContent=s.label;const p=document.createElement('p');p.className='text '+(s.style||'');
+ let offset=0;
+ for(const token of enhanced?(s.keep||[]):[]){const i=s.text.indexOf(token,offset);if(i<0)throw Error('Missing token');p.append(document.createTextNode(s.text.slice(offset,i)));const span=document.createElement('span');span.className='keep';span.textContent=token;p.append(span);offset=i+token.length;}
+ p.append(document.createTextNode(s.text.slice(offset)));section.append(label,p);target.append(section);}
+}
+render(document.querySelector('#baseline'),false);render(document.querySelector('#enhanced'),true);
+const support={autospace:CSS.supports('text-autospace','normal'),strict:CSS.supports('line-break','strict'),balance:CSS.supports('text-wrap','balance')};
+document.querySelector('#support').textContent=`当前浏览器：自动空隙${support.autospace?'支持':'不支持，回退'} · 标题平衡${support.balance?'支持':'不支持，回退'}。支持检测不等于渲染验收。`;
+function relax(){for(const token of document.querySelectorAll('.keep')){token.classList.remove('allow-wrap');if(token.getBoundingClientRect().width>token.parentElement.clientWidth)token.classList.add('allow-wrap');}}
+addEventListener('resize',relax);document.fonts.ready.then(relax);
+// Text sizing and late font changes can change a token without a window resize.
+if('ResizeObserver' in window){const observer=new ResizeObserver(relax);for(const p of document.querySelectorAll('.text'))observer.observe(p);}
+document.fonts.addEventListener('loadingdone',relax);
+document.querySelector('#toggle').addEventListener('click',e=>{const on=document.querySelector('.enhanced').classList.toggle('enabled');e.currentTarget.setAttribute('aria-pressed',String(on));e.currentTarget.textContent=on?'暂停增强':'恢复增强';relax();});
+window.folioTypeStudy={samples,support};
+</script></body></html>
