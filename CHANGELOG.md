@@ -4,6 +4,10 @@ All notable changes to Folio should be recorded in this file.
 
 ## Unreleased
 
+- Refine horizontal mixed-text rules against CLREQ with explicit punctuation/line-edge exceptions, source-versus-policy traceability and boundary fixtures; fix the HTML sample's soft nowrap protection after text-size changes.
+
+- Add Chinese microtypography guidance and a same-text HTML comparison: separate visual spacing from source characters, use bounded phrase protection, and validate each delivery format independently.
+
 - Add a PRO-02 source snapshot check for the existing skill. It copies an allowlisted directory outside the repository and leaves version 1.0.17, packaging, submission, and publication unchanged.
 - Add the bounded TripMind portfolio decision study: existing two-column baseline, accepted screenshot/explanation direction A, and a process/scope alternative, with responsive screenshots and fact/QA receipts.
 - Extend content selection with evidence-versus-diagram guidance and mobile reading-order checks; preserve the difference between author walkthroughs and reader-tested comprehension.

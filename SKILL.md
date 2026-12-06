@@ -56,6 +56,7 @@ For a clear brief, start without a style questionnaire. Ask only about a consequ
 | Reusable editorial/portfolio structures | Relevant heading in `reference-layouts/templates.md` |
 | Presentation composition | `engines/layout-engine.md` |
 | Style or typography changes | `design/style-guide.md`, `engines/typography-engine.md` |
+| Chinese/Latin spacing, punctuation and line-break details | `engines/typography-engine.md` → 中文微排版 |
 | Publication, portfolio or dense text QA | Relevant section in `references/authoring-workflows.md` |
 | Existing export implementation | `engines/export-engine.md`, requested `scripts/export-*.mjs` only |
 
