@@ -1,0 +1,441 @@
+{
+  "pass": true,
+  "checkedAt": "2026-12-06T13:29:24.347Z",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+  "errors": [],
+  "external": [],
+  "results": [
+    {
+      "width": 1440,
+      "overflow": false,
+      "support": {
+        "autospace": true,
+        "size": false,
+        "replace": false
+      },
+      "cases": [
+        {
+          "id": "han-latin",
+          "title": "汉字与西文字母相邻",
+          "text": "汉ABC字",
+          "expected": "positive",
+          "before": 94.96875,
+          "after": 100.96875,
+          "delta": 6,
+          "sourcePreserved": true
+        },
+        {
+          "id": "han-number",
+          "title": "汉字与数字相邻",
+          "text": "汉123字",
+          "expected": "positive",
+          "before": 87.046875,
+          "after": 93.046875,
+          "delta": 6,
+          "sourcePreserved": true
+        },
+        {
+          "id": "punctuation",
+          "title": "中文点号相邻",
+          "text": "，ABC。",
+          "expected": "zero",
+          "before": 94.96875,
+          "after": 94.96875,
+          "delta": 0,
+          "sourcePreserved": true
+        },
+        {
+          "id": "brackets",
+          "title": "中文括号内侧",
+          "text": "（ABC）",
+          "expected": "zero",
+          "before": 94.96875,
+          "after": 94.96875,
+          "delta": 0,
+          "sourcePreserved": true
+        },
+        {
+          "id": "ascii-space",
+          "title": "稿件已有普通空格 U+0020",
+          "text": "汉 ABC 字",
+          "expected": "zero",
+          "before": 105.609375,
+          "after": 105.609375,
+          "delta": 0,
+          "sourcePreserved": true
+        },
+        {
+          "id": "nbsp",
+          "title": "稿件已有不换行空格 U+00A0",
+          "text": "汉 ABC 字",
+          "expected": "zero",
+          "before": 105.609375,
+          "after": 105.609375,
+          "delta": 0,
+          "sourcePreserved": true
+        },
+        {
+          "id": "latin-space",
+          "title": "西文内部词距",
+          "text": "Folio Studio",
+          "expected": "zero",
+          "before": 121.296875,
+          "after": 121.296875,
+          "delta": 0,
+          "sourcePreserved": true
+        },
+        {
+          "id": "fullwidth",
+          "title": "全角西文字符",
+          "text": "汉Ａ字",
+          "expected": "zero",
+          "before": 72,
+          "after": 72,
+          "delta": 0,
+          "sourcePreserved": true
+        },
+        {
+          "id": "line-edge",
+          "title": "强制换行后不补前一行的混排间距",
+          "text": "汉\nABC",
+          "expected": "zero",
+          "before": 46.96875,
+          "after": 46.96875,
+          "delta": 0,
+          "sourcePreserved": true
+        },
+        {
+          "id": "number-unit",
+          "title": "数字与字母单位内部不是汉西交界",
+          "text": "14 pt",
+          "expected": "zero",
+          "before": 51.984375,
+          "after": 51.984375,
+          "delta": 0,
+          "sourcePreserved": true
+        }
+      ],
+      "wrapped": [
+        "检查（Folio Studio），",
+        "温度为−12°C，预算",
+        "¥1200，完成75%后",
+        "再调整原型。"
+      ],
+      "numericIntact": true,
+      "wordsIntact": true,
+      "badPunctuation": [],
+      "edges": {
+        "startOff": {
+          "left": 0,
+          "width": 15.78125
+        },
+        "startOn": {
+          "left": 0,
+          "width": 15.78125
+        },
+        "endOff": {
+          "left": 0,
+          "width": 15.78125
+        },
+        "endOn": {
+          "left": 0,
+          "width": 15.78125
+        }
+      }
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "support": {
+        "autospace": true,
+        "size": false,
+        "replace": false
+      },
+      "cases": [
+        {
+          "id": "han-latin",
+          "title": "汉字与西文字母相邻",
+          "text": "汉ABC字",
+          "expected": "positive",
+          "before": 94.96875,
+          "after": 100.96875,
+          "delta": 6,
+          "sourcePreserved": true
+        },
+        {
+          "id": "han-number",
+          "title": "汉字与数字相邻",
+          "text": "汉123字",
+          "expected": "positive",
+          "before": 87.046875,
+          "after": 93.046875,
+          "delta": 6,
+          "sourcePreserved": true
+        },
+        {
+          "id": "punctuation",
+          "title": "中文点号相邻",
+          "text": "，ABC。",
+          "expected": "zero",
+          "before": 94.96875,
+          "after": 94.96875,
+          "delta": 0,
+          "sourcePreserved": true
+        },
+        {
+          "id": "brackets",
+          "title": "中文括号内侧",
+          "text": "（ABC）",
+          "expected": "zero",
+          "before": 94.96875,
+          "after": 94.96875,
+          "delta": 0,
+          "sourcePreserved": true
+        },
+        {
+          "id": "ascii-space",
+          "title": "稿件已有普通空格 U+0020",
+          "text": "汉 ABC 字",
+          "expected": "zero",
+          "before": 105.609375,
+          "after": 105.609375,
+          "delta": 0,
+          "sourcePreserved": true
+        },
+        {
+          "id": "nbsp",
+          "title": "稿件已有不换行空格 U+00A0",
+          "text": "汉 ABC 字",
+          "expected": "zero",
+          "before": 105.609375,
+          "after": 105.609375,
+          "delta": 0,
+          "sourcePreserved": true
+        },
+        {
+          "id": "latin-space",
+          "title": "西文内部词距",
+          "text": "Folio Studio",
+          "expected": "zero",
+          "before": 121.296875,
+          "after": 121.296875,
+          "delta": 0,
+          "sourcePreserved": true
+        },
+        {
+          "id": "fullwidth",
+          "title": "全角西文字符",
+          "text": "汉Ａ字",
+          "expected": "zero",
+          "before": 72,
+          "after": 72,
+          "delta": 0,
+          "sourcePreserved": true
+        },
+        {
+          "id": "line-edge",
+          "title": "强制换行后不补前一行的混排间距",
+          "text": "汉\nABC",
+          "expected": "zero",
+          "before": 46.96875,
+          "after": 46.96875,
+          "delta": 0,
+          "sourcePreserved": true
+        },
+        {
+          "id": "number-unit",
+          "title": "数字与字母单位内部不是汉西交界",
+          "text": "14 pt",
+          "expected": "zero",
+          "before": 51.984375,
+          "after": 51.984375,
+          "delta": 0,
+          "sourcePreserved": true
+        }
+      ],
+      "wrapped": [
+        "检查（Folio Studio），",
+        "温度为−12°C，预算",
+        "¥1200，完成75%后",
+        "再调整原型。"
+      ],
+      "numericIntact": true,
+      "wordsIntact": true,
+      "badPunctuation": [],
+      "edges": {
+        "startOff": {
+          "left": 0,
+          "width": 15.78125
+        },
+        "startOn": {
+          "left": 0,
+          "width": 15.78125
+        },
+        "endOff": {
+          "left": 0,
+          "width": 15.78125
+        },
+        "endOn": {
+          "left": 0,
+          "width": 15.78125
+        }
+      }
+    },
+    {
+      "width": 320,
+      "overflow": false,
+      "support": {
+        "autospace": true,
+        "size": false,
+        "replace": false
+      },
+      "cases": [
+        {
+          "id": "han-latin",
+          "title": "汉字与西文字母相邻",
+          "text": "汉ABC字",
+          "expected": "positive",
+          "before": 94.96875,
+          "after": 100.96875,
+          "delta": 6,
+          "sourcePreserved": true
+        },
+        {
+          "id": "han-number",
+          "title": "汉字与数字相邻",
+          "text": "汉123字",
+          "expected": "positive",
+          "before": 87.046875,
+          "after": 93.046875,
+          "delta": 6,
+          "sourcePreserved": true
+        },
+        {
+          "id": "punctuation",
+          "title": "中文点号相邻",
+          "text": "，ABC。",
+          "expected": "zero",
+          "before": 94.96875,
+          "after": 94.96875,
+          "delta": 0,
+          "sourcePreserved": true
+        },
+        {
+          "id": "brackets",
+          "title": "中文括号内侧",
+          "text": "（ABC）",
+          "expected": "zero",
+          "before": 94.96875,
+          "after": 94.96875,
+          "delta": 0,
+          "sourcePreserved": true
+        },
+        {
+          "id": "ascii-space",
+          "title": "稿件已有普通空格 U+0020",
+          "text": "汉 ABC 字",
+          "expected": "zero",
+          "before": 105.609375,
+          "after": 105.609375,
+          "delta": 0,
+          "sourcePreserved": true
+        },
+        {
+          "id": "nbsp",
+          "title": "稿件已有不换行空格 U+00A0",
+          "text": "汉 ABC 字",
+          "expected": "zero",
+          "before": 105.609375,
+          "after": 105.609375,
+          "delta": 0,
+          "sourcePreserved": true
+        },
+        {
+          "id": "latin-space",
+          "title": "西文内部词距",
+          "text": "Folio Studio",
+          "expected": "zero",
+          "before": 121.296875,
+          "after": 121.296875,
+          "delta": 0,
+          "sourcePreserved": true
+        },
+        {
+          "id": "fullwidth",
+          "title": "全角西文字符",
+          "text": "汉Ａ字",
+          "expected": "zero",
+          "before": 72,
+          "after": 72,
+          "delta": 0,
+          "sourcePreserved": true
+        },
+        {
+          "id": "line-edge",
+          "title": "强制换行后不补前一行的混排间距",
+          "text": "汉\nABC",
+          "expected": "zero",
+          "before": 46.96875,
+          "after": 46.96875,
+          "delta": 0,
+          "sourcePreserved": true
+        },
+        {
+          "id": "number-unit",
+          "title": "数字与字母单位内部不是汉西交界",
+          "text": "14 pt",
+          "expected": "zero",
+          "before": 51.984375,
+          "after": 51.984375,
+          "delta": 0,
+          "sourcePreserved": true
+        }
+      ],
+      "wrapped": [
+        "检查（Folio Studio），",
+        "温度为−12°C，预算",
+        "¥1200，完成75%后",
+        "再调整原型。"
+      ],
+      "numericIntact": true,
+      "wordsIntact": true,
+      "badPunctuation": [],
+      "edges": {
+        "startOff": {
+          "left": 0,
+          "width": 15.78125
+        },
+        "startOn": {
+          "left": 0,
+          "width": 15.78125
+        },
+        "endOff": {
+          "left": 0,
+          "width": 15.78125
+        },
+        "endOn": {
+          "left": 0,
+          "width": 15.78125
+        }
+      }
+    },
+    {
+      "kind": "simulated-200-percent-text",
+      "width": 390,
+      "overflow": false,
+      "overwide": [],
+      "relaxed": [],
+      "sourcePreserved": true
+    },
+    {
+      "kind": "simulated-200-percent-text",
+      "width": 320,
+      "overflow": false,
+      "overwide": [],
+      "relaxed": [
+        "留一点空间。"
+      ],
+      "sourcePreserved": true
+    }
+  ]
+}

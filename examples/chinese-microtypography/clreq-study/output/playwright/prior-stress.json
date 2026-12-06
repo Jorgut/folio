@@ -1,0 +1,15 @@
+{
+  "width": 320,
+  "overflow": true,
+  "overwide": [
+    {
+      "id": "punctuation",
+      "group": "panel enhanced enabled",
+      "scroll": 340,
+      "frame": 280
+    }
+  ],
+  "protected": [
+    "留一点空间。"
+  ]
+}
