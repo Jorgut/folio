@@ -1,0 +1,36 @@
+{
+  "title": "Change two days. Keep five promises.",
+  "intro": "TripMind turns a vague preference into visible rules, then proposes a local change to a seven-day Northern Xinjiang plan.",
+  "why": "A fresh itinerary can hide which earlier decisions survived. Showing the affected days before committing lets the traveller judge the change without giving up the original plan.",
+  "steps": [
+    {
+      "id": "intent",
+      "label": "01 / INTENT",
+      "title": "Start with a preference",
+      "text": "“I don’t want places that feel too touristy.” Open Translate from the existing plan to inspect the rules."
+    },
+    {
+      "id": "rules",
+      "label": "02 / TRANSLATE",
+      "title": "Make the rules inspectable",
+      "text": "Review lower crowds, more local experience, more nature and an unchanged budget. Confirm & replan opens the proposal; the itinerary has not yet been committed."
+    },
+    {
+      "id": "review",
+      "label": "03 / REVIEW",
+      "title": "See what will move",
+      "text": "The proposal shows a sunrise on D3 and a later start with a shorter walk on D4. D1–D2 and D5–D7 keep their stays and transfers."
+    },
+    {
+      "id": "commit",
+      "label": "04 / DECIDE",
+      "title": "The traveller commits",
+      "text": "Keep current declines the proposal. Use this plan accepts it. The choice stays with the traveller rather than committing a new itinerary automatically."
+    }
+  ],
+  "scope": "D1–D2 protected · D3–D4 proposed changes · D5–D7 protected",
+  "try": "Open the Web prototype → Translate → Confirm & replan → compare Keep current with Use this plan.",
+  "boundary": "Self-initiated concept. Planning estimates, not live inventory. This fragment explains an interaction; it does not demonstrate a measured usability improvement.",
+  "prototype": "https://altn.vision/projects/tripmind-demo/web.html",
+  "case": "https://altn.vision/projects/tripmind"
+}
