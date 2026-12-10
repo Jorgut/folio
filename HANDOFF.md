@@ -1,5 +1,45 @@
 # Folio · Session Handoff
 
+## GitHub 同步交付 / 2026-12-10
+
+- 用户明确授权整理并推送全部已验证修复、交付和文档。发布 real-copy 的源码、两份 PPTX（修复稿＋历史初稿）、阅读／Google PDF、独立渲染与分阶段证据；根 README 中英直接展示预览并提供下载。gitignore 仅为本样例的明确交付／坏 PDF 测试夹具放行，不取消全局二进制忽略。
+- 研发过程与桌面截图仅存本地归档；保留原路径以免破坏历史证据引用。已有 IDML 两文件及 12 月 3 日 SkillHub 交接改动不包含在本轮同步，原样留本地。版本仍 1.0.17 / Unreleased，未部署网站、未改变 Google 分享权限。
+- 最新验证：源原文／字号与 PDF 双提取器 20 段覆盖、原型链接、图片／边界、补丁幂等、正负例均保留；Google PDF 正负例 4/4。同步后以远端 main 的提交及下载文件哈希核对结果为准。
+
+## Google PDF 文字保真收尾 / 2026-12-10
+
+- 用户继续授权后，恢复因自动审批额度中断的 QA 副本标题，并读回确认。新副本 1gBBFTHVuJN4of8nMYGlbszMi-ooPFruq_B7QA63SaXk 已命名 PDF-safe typography；既有接受稿、旧 QA 副本及分享权限不变。未推送／部署。
+- 当前本页云字体请求 Arial，Google PDF 实嵌 ArialMT／MS-PGothic／SimHei。两段问题框为 480→444／456 CSS px；原文、字号、锚点、高度、图片及其余几何不变。新鲜导出 pypdf／Poppler 均覆盖全部 20 段源字符，仅忽略版面空白，无 Unicode／字形归一化替换；原型链接、字体嵌入与实际断行通过。
+- 样例新增 verify_cloud_pdf.py、test_cloud_pdf.py，更新 cloud_typography.py。正负案例 4/4：正常接受，旧 Noto 实际 PDF、改原文、错字号均拒绝；负 PDF 双提取器各检出 12 段差异。补丁几何幂等，新导出预览与 12 月 8 日 Arial-fit 像素一致。旧 Noto 配方／坏 PDF 独立归档，不抹去失败记录。
+- 最终文件 output/pdf/tripmind-zh-google-pdf-safe.pdf；证据 output/qa/pdf-fidelity-2026-12-10。README 当前状态与排版指南／CHANGELOG 已同步。Keynote／PowerPoint 本轮代码未改，不增加 GUI、Windows 或全 Unicode 支持声明。
+
+## 兼容修复完成 / 2026-12-08
+
+- 当前授权的两个修复已落地于 real-copy 样例：native_pptx.py 调用 register_notes_master.py，仅补 notesMasterIdLst。新生成文件 Keynote 16.0 直接导入／改字／渲染通过；与旧包仅 presentation.xml 的新增登记不同，页面 XML、几何、图片、备注不变。PowerPoint 16.115.3 回归通过。修复文件独立命名 keynote-compatible，旧交付保留。
+- 诊断更正：初期 POSIX 文件传递混入沙盒权限错误，字节相同的阳性对照也失败；改为 as alias 后对照通过。中间 ZIP／结构探针的失败不能作为定位依据；不应用未证实的 ZIP、打印机、网格或画布修改。
+- Google Slides 从修复 PPTX 新导入，20 段原文及字号精确一致；使用 Noto Sans SC，两个问题段落框 480→456 CSS px，保留锚点与字号，实际 PDF 逗号行首和单字尾已消除。API 改标题／恢复通过。Google PDF 有兼容字形编码差异，不能宣称复制文本逐码一致；原生 Slides 正文一致。
+- 证据：real-copy/output/qa/compat-fix-2026-12-08。辅助函数 2 测试、验证器正负例 5/5（含缺失备注登记）；四份 PowerPoint／Keynote 原生 PDF 全文、编辑标题与原型链接通过。源脚本／指南／CHANGELOG 已更新；未提交、推送或部署。仍未测试鼠标图片替换、Windows、所有字体与全部 Unicode 禁则。
+
+## 目标应用 QA / 2026-12-08
+
+- 用户授权继续 PowerPoint／Keynote／Google Slides 验收；仅副本。PowerPoint 16.115.3 原始文件打开、原生段落改字及 PDF 渲染通过。Keynote 16.0 原始 PPTX 导入失败；PowerPoint 另存副本可导入、编辑、渲染；仅移除 screen4x3 标签仍失败，根因未定位，不宣称生产器已修复。
+- Google Slides 测试副本已创建，20 原生文字框＋2 图、全文精确读回、API 改标题／恢复通过。字体变 Arimo/Arial，出现逗号行首，视觉未通过；未公开分享。五个目标应用 PDF 全文与原型链接检查通过。原生脚本／API 不能当鼠标 GUI、图片替换或跨系统验收。
+- 证据见 real-copy/output/qa/native-apps-2026-12-08；完整本地过程在 Documents/Codex/2026-12-08/folio-native-app-qa。原交付未改、未推送／部署。下一步是 PPTX 直接 Keynote 导入诊断及 Google 云字体／禁则修复，不能标为全平台完成。
+
+## 验收流程补齐 / 2026-12-07
+
+- 已批准范围的完成审计见 real-copy/output/qa/recheck-2026-12-07/AUDIT.md；新增本样例的一次命令新目录复现流程，不做通用导出器重构。完整 8 阶段通过，HTML 1440/390/320、PDF、原生 PPTX、LibreOffice 独立渲染均复现。
+- 格式检查改为原生段落顺序／数量精确一致；文件级修改标题并独立渲染的结果进入 editProbe 报告。验证器正负案例 4/4：接受正常文件，拒绝改字、错字号、缺图。原交付保留；新证据独立子目录。几何一致，手机和两个 PDF 渲染像素一致，桌面截图局部像素差异已记录和目视复查。
+- 本轮已批准本地研发与验证闭环完成；不等于全历史路线图完成。PowerPoint／Keynote／Google Slides GUI、跨系统字体与读者研究仍未验收，不计作本轮已支持能力。未提交／推送新增实稿、未部署、未改其他窗口代码。
+
+## 实稿与跨格式验收 / 2026-12-06
+
+- 按用户“开始”授权收尾规则基线并推送 GitHub：`fa13641`（五个范围拆分提交）。既有 IDML 与 12 月 3 日旧交接改动未纳入，远端其他窗口的 PRO-02 更新已保留；版本仍 1.0.17 / Unreleased。
+- 本地新增 examples/chinese-microtypography/real-copy：TripMind A 关系的中文编辑稿，不假称既有正式中文文章。沿用网页版心／字号；1440×1778px 自定义阅读页，不是 A4。HTML 1440/390/320 检查与手机标题／控件名断行审校通过。未改 altnvision、网页编辑器或通用导出器。
+- PDF 与 PPTX 均 1 页，20 个文字块完整；PPTX 为 20 原生段落文本框＋2 独立图片，字号换算／形状边界／包结构通过。浏览器 PDF 与 LibreOffice 26.2.5.2 独立排版的 PPTX PDF 均提取全文、保留原型链接，字体报告与渲染已检查。一次性副本修改标题并渲染提取通过，正式交付未改。
+- CSS nowrap／balance 未当作原生 PPTX 能力；渲染器的行距／基线／部分换行、规则线与超链接颜色差异明确记录。PowerPoint／Keynote／Google Slides GUI、跨系统字体、印刷和读者理解仍未验证。
+- 新实稿、源脚本及本轮格式报告仅本地待用户审阅，没有再次推送或部署。规则指南新增了这个有限证据的入口；后续若要发布实稿须明确纳入 PDF／PPTX（当前仓库全局忽略这两类文件），不能只提交 HTML 后误称三种交付都已同步。
+
 ## 深入核查 / 2026-12-06 / CLREQ 横排混排
 
 - Codex 继续本地 Folio 迭代；研究 §6.3.3 及相关数字／西文断行、标点、字面章节。新增 references/clreq-horizontal-mixing.md，区分草案需求、Folio 项目选择与当前 Chrome 能力，不把 0.25em、NBSP 或 nowrap 全局化。不改 altnvision、网页编辑器或导出器。
