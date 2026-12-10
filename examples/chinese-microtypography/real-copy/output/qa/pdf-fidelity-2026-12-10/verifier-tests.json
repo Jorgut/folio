@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "case": "valid",
+      "expectedExit": 0,
+      "actualExit": 0,
+      "passed": true
+    },
+    {
+      "case": "compatibility-glyph-pdf",
+      "expectedExit": 1,
+      "actualExit": 1,
+      "passed": true
+    },
+    {
+      "case": "changed-native-text",
+      "expectedExit": 1,
+      "actualExit": 1,
+      "passed": true
+    },
+    {
+      "case": "wrong-native-point-size",
+      "expectedExit": 1,
+      "actualExit": 1,
+      "passed": true
+    }
+  ]
+}

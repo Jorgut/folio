@@ -1,0 +1,4 @@
+{
+  "transformPatchIdempotent": true,
+  "freshRenderMatchesPreviousPixels": true
+}

@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "errors": [],
+  "sourceNativeTextExact": true,
+  "pdfCharacterCoverage": {
+    "pypdf": {
+      "expectedBlocks": 20,
+      "missingBlockIndices": []
+    },
+    "poppler": {
+      "expectedBlocks": 20,
+      "missingBlockIndices": []
+    }
+  },
+  "normalization": "layout whitespace only; no Unicode normalization, glyph substitution or OCR",
+  "fontRequested": "Arial",
+  "actualPdfFonts": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nMUFUZY+ArialMT                       CID TrueType      Identity-H       yes yes yes     12  0\nMUFUZY+MS-PGothic                    CID TrueType      Identity-H       yes yes yes     13  0\nMUFUZY+SimHei                        CID TrueType      Identity-H       yes yes yes     14  0\n",
+  "badLineStarts": [],
+  "prototypeLinkTargets": [
+    "https://altn.vision/projects/tripmind-demo/web.html"
+  ],
+  "pdfSha256": "018c3b26c75274ba730288edef947c696ce540f76767aef9d9f22447eb9a9908",
+  "nativeUrl": "https://docs.google.com/presentation/d/1gBBFTHVuJN4of8nMYGlbszMi-ooPFruq_B7QA63SaXk/edit"
+}
