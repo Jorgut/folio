@@ -1,0 +1,42 @@
+[
+  {
+    "stage": "build",
+    "seconds": 0.043,
+    "exitCode": 0
+  },
+  {
+    "stage": "browser-open",
+    "seconds": 1.77,
+    "exitCode": 0
+  },
+  {
+    "stage": "html-and-print",
+    "seconds": 1.442,
+    "exitCode": 0
+  },
+  {
+    "stage": "native-pptx",
+    "seconds": 0.235,
+    "exitCode": 0
+  },
+  {
+    "stage": "independent-render",
+    "seconds": 6.907,
+    "exitCode": 0
+  },
+  {
+    "stage": "format-and-edit-check",
+    "seconds": 5.06,
+    "exitCode": 0
+  },
+  {
+    "stage": "pdf-html",
+    "seconds": 0.107,
+    "exitCode": 0
+  },
+  {
+    "stage": "pdf-pptx",
+    "seconds": 0.058,
+    "exitCode": 0
+  }
+]
