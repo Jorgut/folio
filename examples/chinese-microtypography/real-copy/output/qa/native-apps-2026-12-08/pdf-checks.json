@@ -1,0 +1,53 @@
+{
+  "powerpoint-native": {
+    "pages": 1,
+    "missingBlocks": [],
+    "prototypeLink": true,
+    "linkTargets": [
+      "https://altn.vision/projects/tripmind-demo/web.html",
+      "https://altn.vision/projects/tripmind-demo/web.html",
+      "https://altn.vision/projects/tripmind-demo/web.html",
+      "https://altn.vision/projects/tripmind-demo/web.html"
+    ],
+    "sha256": "a5138ab6f34acf714984f5b5801479b5285a5b6dfb1c59fe1d5c515257696911"
+  },
+  "powerpoint-edited": {
+    "pages": 1,
+    "missingBlocks": [],
+    "prototypeLink": true,
+    "linkTargets": [
+      "https://altn.vision/projects/tripmind-demo/web.html",
+      "https://altn.vision/projects/tripmind-demo/web.html",
+      "https://altn.vision/projects/tripmind-demo/web.html",
+      "https://altn.vision/projects/tripmind-demo/web.html"
+    ],
+    "sha256": "c00021bb8141f91756a80dba99a7debaf0a13163215d2ee34a70f7a812073c0c"
+  },
+  "google-slides": {
+    "pages": 1,
+    "missingBlocks": [],
+    "prototypeLink": true,
+    "linkTargets": [
+      "https://altn.vision/projects/tripmind-demo/web.html"
+    ],
+    "sha256": "8cd8821ccae253b4de8fd9f79acab516d54cc0741f21aaa7fbbb0f7c3d3786e8"
+  },
+  "keynote-normalized": {
+    "pages": 1,
+    "missingBlocks": [],
+    "prototypeLink": true,
+    "linkTargets": [
+      "https://altn.vision/projects/tripmind-demo/web.html"
+    ],
+    "sha256": "442c66a89941869ed9ba99ab11eca501455eb9d6d4e100f5259b04d347dcf077"
+  },
+  "keynote-edited": {
+    "pages": 1,
+    "missingBlocks": [],
+    "prototypeLink": true,
+    "linkTargets": [
+      "https://altn.vision/projects/tripmind-demo/web.html"
+    ],
+    "sha256": "0d554a0188c991049aa12b526211a1b2a16129972cd030633cfb4c92569793d4"
+  }
+}

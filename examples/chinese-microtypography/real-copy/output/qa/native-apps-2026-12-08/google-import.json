@@ -1,0 +1,106 @@
+{
+  "presentationId": "1BYrq-1sCYVXLwbQax5VIa85XPzDj_82gE8KWZUUGV0Y",
+  "url": "https://docs.google.com/presentation/d/1BYrq-1sCYVXLwbQax5VIa85XPzDj_82gE8KWZUUGV0Y",
+  "slides": 1,
+  "elements": 22,
+  "textFrames": 20,
+  "images": 2,
+  "fonts": [
+    "Arimo",
+    "Arial"
+  ],
+  "pageSize": {
+    "width": {
+      "magnitude": 13716000,
+      "unit": "EMU"
+    },
+    "height": {
+      "magnitude": 16935450,
+      "unit": "EMU"
+    }
+  },
+  "blocks": [
+    {
+      "id": "p1_i2",
+      "text": "TRIPMIND / 局部调整"
+    },
+    {
+      "id": "p1_i3",
+      "text": "只调整两天，保留其余五天的安排"
+    },
+    {
+      "id": "p1_i4",
+      "text": "TripMind 把「少一点游客感」转为可检查的规则，为北疆 7 天行程提出局部调整。旅行者先看变化，再决定是否采用。"
+    },
+    {
+      "id": "p1_i5",
+      "text": "为什么先看提案"
+    },
+    {
+      "id": "p1_i6",
+      "text": "重新生成一份行程，容易让人看不清原来的决定是否仍然有效。TripMind 先标出调整范围，再展示具体提案，让旅行者能比较新旧安排，而不用先放弃原计划。"
+    },
+    {
+      "id": "p1_i7",
+      "text": "把偏好转成可检查的规则"
+    },
+    {
+      "id": "p1_i8",
+      "text": "在现有行程中打开 Translate，检查降低拥挤程度、增加本地体验、增加自然偏好及预算不变这四项规则。确认规则后，Confirm & replan 才进入提案预览。"
+    },
+    {
+      "id": "p1_i9",
+      "text": "先说明哪些日期不会变"
+    },
+    {
+      "id": "p1_i10",
+      "text": "D3–D4 是可调整窗口；D1–D2 和 D5–D7 保持原有住宿与接驳安排。规则确认不等于立即采用新行程。"
+    },
+    {
+      "id": "p1_i12",
+      "text": "规则弹窗：偏好、预算与调整范围同时可见。"
+    },
+    {
+      "id": "p1_i13",
+      "text": "把变化落到具体安排"
+    },
+    {
+      "id": "p1_i14",
+      "text": "提案将 D3 调整为日出活动，并为 D4 提供较晚出发、较短步行的安排。旅行者可以对照两天的变化，再判断是否适合自己。"
+    },
+    {
+      "id": "p1_i15",
+      "text": "由旅行者确认采用"
+    },
+    {
+      "id": "p1_i16",
+      "text": "Keep current 保留当前行程；Use this plan 接受提案。系统展示选择，不替旅行者自动确认。"
+    },
+    {
+      "id": "p1_i18",
+      "text": "提案弹窗：两天的变化与确认选择。"
+    },
+    {
+      "id": "p1_i19",
+      "text": "可调整：D3–D4　／　保持原安排：D1–D2、D5–D7"
+    },
+    {
+      "id": "p1_i20",
+      "text": "打开 Web 原型，选择 Translate，再点 Confirm & replan，比较 Keep current 与 Use this plan。"
+    },
+    {
+      "id": "p1_i21",
+      "text": "体验 TripMind 原型 ↗"
+    },
+    {
+      "id": "p1_i22",
+      "text": "自主概念项目；价格为规划估算，不代表实时库存。这一片段展示交互设计，不声称已经证明可用性提升。"
+    },
+    {
+      "id": "p1_i23",
+      "text": "图像：TripMind / Altankhuu Jorgutyn；原型截图的局部裁切。"
+    }
+  ],
+  "nativeEditReadback": true,
+  "restored": true
+}
