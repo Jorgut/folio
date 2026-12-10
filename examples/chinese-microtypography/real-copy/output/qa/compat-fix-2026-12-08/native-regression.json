@@ -1,0 +1,30 @@
+{
+  "powerpoint-corrected-20261208": {
+    "passed": true,
+    "pages": 1,
+    "missingBlocks": [],
+    "prototypeLink": true,
+    "sha256": "fc1837c0a9f36e5d6ebf4d06db74738cbf1ea1161caedf0d434da91ccc2c7cb1"
+  },
+  "powerpoint-corrected-edit-20261208": {
+    "passed": true,
+    "pages": 1,
+    "missingBlocks": [],
+    "prototypeLink": true,
+    "sha256": "73b4badcd57b1bf86e03dcbfeff791738b7beb754212927123bc9cc924d409b5"
+  },
+  "keynote-corrected-20261208": {
+    "passed": true,
+    "pages": 1,
+    "missingBlocks": [],
+    "prototypeLink": true,
+    "sha256": "bfd0310f90b7a2c66848b748a74063de2112df615065877325545ab83f5a57d9"
+  },
+  "keynote-corrected-edit-20261208": {
+    "passed": true,
+    "pages": 1,
+    "missingBlocks": [],
+    "prototypeLink": true,
+    "sha256": "dc92c6c40a1929201d610d59c19eac0d35abcce317a58f2d15d6f65f0b27af54"
+  }
+}

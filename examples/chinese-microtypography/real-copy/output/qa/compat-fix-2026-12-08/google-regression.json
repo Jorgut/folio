@@ -1,0 +1,14 @@
+{
+  "passedNativeAndVisualChecks": true,
+  "slides": 1,
+  "textFrames": 20,
+  "sourceTextExact": true,
+  "font": "Noto Sans SC",
+  "fontSizesPreserved": true,
+  "missingPdfBlocksAfterDocumentedNormalization": [],
+  "prohibitedLineStarts": [],
+  "nativeEditAndRestore": true,
+  "url": "https://docs.google.com/presentation/d/18WHxNeq5k278YztmmGgtTORxZvwoG31mTxGe8BCjPig/edit",
+  "pdfPlaintextExact": false,
+  "pdfExtractionLimitation": "Google PDF uses compatibility radicals/ligatures and figure-dash/slash glyph mappings, including radical ⻅ for 见. Coverage check uses NFKC plus explicit mappings. This is not exact PDF plaintext preservation; native Slides text is exact."
+}
