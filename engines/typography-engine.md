@@ -62,6 +62,8 @@ Do not use shrink-to-fit as the default fix. Preserve confirmed type sizes and c
 
 HTML 在实际字体与宽度下比较增强前后，检查禁则、短语保护、窄屏与字号放大后的溢出，并确认文本内容／选择复制未被改写。PPTX、PDF、Figma、InDesign 分别使用其原生文字能力并渲染验证；CSS 属性不会自动传入这些格式，PDF 还需检查文字提取。某端未测就标未测。
 
+[TripMind 一页中文实稿验收](../examples/chinese-microtypography/real-copy/README.md)展示了这一过程：同源文字、网页与 PDF／原生 PPTX 的独立检查。该样例为兼顾文件交付明确采用文案空格策略，不能据此给所有用户稿件加空格；PPTX 已分别在 LibreOffice、PowerPoint 与 Keynote 原生渲染和改字验证；Google Slides 另做云字体与局部文字框适配。详情见样例的目标应用报告，不能据此宣称像素级一致或通用兼容。按模板字体、文字框和目标引擎审查断行，不将单一成功案例升级成通用导出器能力。
+
 [对照小样与验收记录](../examples/chinese-microtypography/index.html)保留同源文本、关闭自动空隙的控制组、可暂停的增强组以及实际间距测量；它不是苹果样式复刻，也不证明其他格式已经支持。规则依据：[W3C 中文排版需求](https://www.w3.org/TR/clreq/)与 [CSS Text 的 text-autospace](https://drafts.csswg.org/css-text-4/#text-autospace-property)；[SkyWT 的文章](https://sspai.com/post/115399)用于案例观察，不将其中字体推测或品牌评价视为通用标准。
 
 进一步见 [CLREQ 横排混排采用矩阵](../references/clreq-horizontal-mixing.md)及[边界实验](../examples/chinese-microtypography/clreq-study/index.html)。所研究的 CLREQ 2026-11-04 版本是 Group Note Draft，CSS Text Level 4 引用的是工作草案，不称为强制认证标准；文档建议、Folio 策略与实际已测能力分开记录。
@@ -114,3 +116,9 @@ IF 中文内容 → 衬线用 Noto Serif SC，无衬线用 Noto Sans SC
 - ❌ 一行超过 80 个字符（行长过长）
 - ❌ 使用超过 3 种不同字体家族
 - ❌ 全大写正文（降低可读性）
+
+### 目标应用导入与云字体
+
+- 对带备注的 python-pptx 输出，检查 notes-master 关系是否在 presentation.xml 中登记；本样例通过最小登记修复 Keynote 导入，未改变页面几何或删除备注。必须在实际 Keynote 中开文件验证，不能把 ZIP／文本检查当作导入通过。原生自动化需要正确传递文件访问权限；先使用已知可打开文件作正向对照，避免把访问错误当格式损坏。
+- 云端字体替代后复查全部原生段落、字号及实际渲染。仅调整实测出问题的文字框或经确认的内容流；不要批量缩字、拆行文本框或插隐藏字符。样例的 92.5%／95% 框宽是当前字体下的个案适配，不是全局布局参数。
+- 原生编辑文本、PDF 显示和 PDF 复制文本是三种独立证据。本样例的 Google Noto PDF 曾出现兼容字形编码，后续 Arial 与实测回退字体的导出通过双提取器原文检查。保留旧 PDF 为负例；检查只忽略版面空白，不以 NFKC／字形替换掩盖源字符改变。字体或引擎变化后应重新验收，不能把本页成功推广为通用保证。

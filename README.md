@@ -15,6 +15,19 @@
 
 Turn a brief into editorial presentations and portfolios. Start with HTML; refine or export to PPTX, PDF, Figma, or IDML.
 
+### Verified Chinese case fragment / 2026-12-10
+
+A single TripMind editorial fragment with responsive HTML, a native editable PPTX, and independently checked PDFs. The corrected PPTX opens and edits in PowerPoint and Keynote on macOS; the Google Slides adaptation preserves all 20 source text blocks and point sizes. Its latest PDF passes two text extractors without Unicode substitution. These are bounded sample checks, not an all-platform compatibility guarantee. The reading canvas is custom portrait, not A4.
+
+[HTML and source](examples/chinese-microtypography/real-copy/) · [Editable PPTX](examples/chinese-microtypography/real-copy/output/pptx/tripmind-zh-native-keynote-compatible.pptx) · [Reading PDF](examples/chinese-microtypography/real-copy/output/pdf/tripmind-zh-html.pdf) · [Google Slides PDF](examples/chinese-microtypography/real-copy/output/pdf/tripmind-zh-google-pdf-safe.pdf) · [Latest QA](examples/chinese-microtypography/real-copy/output/qa/pdf-fidelity-2026-12-10/)
+
+<details>
+<summary>View the verified Google PDF preview</summary>
+
+![TripMind Chinese editorial fragment rendered from Google Slides PDF](examples/chinese-microtypography/real-copy/output/qa/pdf-fidelity-2026-12-10/preview.jpg)
+
+</details>
+
 ### Editorial sample
 
 These are **actual exports from the editable [PowerPoint adaptation](demos/distributed-studio/folio-editorial-sample.pptx)** of the [HTML editorial sample](demos/distributed-studio/index.html), not screenshots of the HTML page. Slides 1–5 show the five facing-page spreads with the presentation canvas margins cropped away. Slides 6–8 show the complete 16:9 layout studies.
@@ -659,6 +672,19 @@ MIT · Copyright (c) 2026 Jorgut
 ![License](https://img.shields.io/github/license/Jorgut/folio?style=flat-square)
 
 把主题和素材交给 Folio，先产出杂志式 HTML，再按需导出 PPTX、PDF、Figma 或 IDML。
+
+### 已验证中文案例片段 / 2026-12-10
+
+TripMind 单一叙事片段现包含响应式 HTML、原生可编辑 PPTX 与独立检查的 PDF。修复 PPTX 已在 macOS PowerPoint／Keynote 打开和改字验收；Google Slides 保留 20 段原文与字号，其最新 PDF 通过双提取器检查，无 Unicode 字形替换。仅代表本页验证，不是全部平台／字体兼容保证；当前为自定义竖版阅读画布，不是 A4。
+
+[HTML 与源码](examples/chinese-microtypography/real-copy/) · [可编辑 PPTX](examples/chinese-microtypography/real-copy/output/pptx/tripmind-zh-native-keynote-compatible.pptx) · [阅读 PDF](examples/chinese-microtypography/real-copy/output/pdf/tripmind-zh-html.pdf) · [Google Slides PDF](examples/chinese-microtypography/real-copy/output/pdf/tripmind-zh-google-pdf-safe.pdf) · [最新验收](examples/chinese-microtypography/real-copy/output/qa/pdf-fidelity-2026-12-10/)
+
+<details>
+<summary>直接查看已验证的 Google PDF 预览</summary>
+
+![Google Slides PDF 的中文案例片段实际渲染](examples/chinese-microtypography/real-copy/output/qa/pdf-fidelity-2026-12-10/preview.jpg)
+
+</details>
 
 ## 视觉样刊
 

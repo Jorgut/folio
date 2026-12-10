@@ -4,6 +4,10 @@ All notable changes to Folio should be recorded in this file.
 
 ## Unreleased
 
+- Resolve the Chinese sample’s Google PDF character-copy regression with a measured Arial/fallback profile and strict dual-extractor checks; preserve the prior Noto PDF as a failing fixture instead of normalizing changed characters into a passing result.
+
+- Repair the Chinese sample’s native Keynote import by registering its notes master; add producer/verifier regressions and a bounded Google Slides typography adaptation, with separate native-text versus PDF-copy fidelity evidence.
+
 - Refine horizontal mixed-text rules against CLREQ with explicit punctuation/line-edge exceptions, source-versus-policy traceability and boundary fixtures; fix the HTML sample's soft nowrap protection after text-size changes.
 
 - Add Chinese microtypography guidance and a same-text HTML comparison: separate visual spacing from source characters, use bounded phrase protection, and validate each delivery format independently.
