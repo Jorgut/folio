@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "case": "valid",
+      "expected": "accept",
+      "exitCode": 0,
+      "passed": true
+    },
+    {
+      "case": "changed-text",
+      "expected": "reject",
+      "exitCode": 1,
+      "passed": true
+    },
+    {
+      "case": "wrong-font-size",
+      "expected": "reject",
+      "exitCode": 1,
+      "passed": true
+    },
+    {
+      "case": "missing-picture",
+      "expected": "reject",
+      "exitCode": 1,
+      "passed": true
+    },
+    {
+      "case": "missing-notes-registration",
+      "expected": "reject",
+      "exitCode": 1,
+      "passed": true
+    }
+  ]
+}
