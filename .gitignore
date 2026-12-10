@@ -6,3 +6,9 @@ node_modules/
 .env
 .git/
 .cache/
+
+# Checked-in deliverables and one explicit regression fixture for the Chinese sample.
+!examples/chinese-microtypography/real-copy/output/pdf/*.pdf
+!examples/chinese-microtypography/real-copy/output/pptx/*.pptx
+!examples/chinese-microtypography/real-copy/output/lo/*.pdf
+!examples/chinese-microtypography/real-copy/output/qa/pdf-fidelity-2026-12-10/fixtures/prior-noto.pdf
