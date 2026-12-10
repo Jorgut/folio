@@ -1,0 +1,27 @@
+[
+  {
+    "file": "html-1440.jpg",
+    "sameDimensions": true,
+    "pixelsIdentical": false
+  },
+  {
+    "file": "html-390.jpg",
+    "sameDimensions": true,
+    "pixelsIdentical": true
+  },
+  {
+    "file": "html-320.jpg",
+    "sameDimensions": true,
+    "pixelsIdentical": true
+  },
+  {
+    "file": "pdf-html.jpg",
+    "sameDimensions": true,
+    "pixelsIdentical": true
+  },
+  {
+    "file": "pdf-pptx.jpg",
+    "sameDimensions": true,
+    "pixelsIdentical": true
+  }
+]
