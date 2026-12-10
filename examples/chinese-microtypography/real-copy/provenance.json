@@ -1,0 +1,14 @@
+{
+  "caseSource": "https://altn.vision/projects/tripmind",
+  "copyBasis": "Chinese editorial translation of the verified TripMind fragment; no new project claims.",
+  "images": [
+    {
+      "file": "rules-detail.jpg",
+      "sha256": "75012976e61a6d29e492e07a04bb8ea25e14f71c24c7284bdf8c1c8ac66f6655"
+    },
+    {
+      "file": "proposal-detail.jpg",
+      "sha256": "13bf5183e3b63214075604ef9b2e56b7cd4b6f59a6b6a3307f15fc6e7817cdc1"
+    }
+  ]
+}
