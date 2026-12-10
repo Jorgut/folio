@@ -1,0 +1,47 @@
+{
+  "scope": "One real editorial Chinese adaptation of the verified TripMind fragment; not an A4 document or product deployment.",
+  "canvasPx": {
+    "width": 1440,
+    "height": 1778
+  },
+  "htmlViewports": [
+    1440,
+    390,
+    320
+  ],
+  "formats": {
+    "html_pdf": {
+      "pages": 1,
+      "sizePt": [
+        1080.0,
+        1333.91992
+      ],
+      "missingBlocks": [],
+      "expectedBlockCount": 20,
+      "fontReport": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nAAAAAA+ArialUnicodeMS                CID TrueType      Identity-H       yes yes yes      4  0\nBAAAAA+ArialUnicodeMS                CID TrueType      Identity-H       yes yes yes      5  0\nCAAAAA+ArialUnicodeMS                CID TrueType      Identity-H       yes yes yes      6  0\nDAAAAA+ArialUnicodeMS                CID TrueType      Identity-H       yes yes yes      7  0\nEAAAAA+ArialUnicodeMS                CID TrueType      Identity-H       yes yes yes      8  0\nFAAAAA+ArialUnicodeMS                CID TrueType      Identity-H       yes yes yes     12  0\nGAAAAA+ArialUnicodeMS                CID TrueType      Identity-H       yes yes yes     13  0\n",
+      "prototypeLink": true,
+      "sha256": "1a725543f052a29aa532f91a2b8ec572e975be9d16ddf82bbb61b4c9e6f729eb"
+    },
+    "pptx_render_pdf": {
+      "pages": 1,
+      "sizePt": [
+        1080.0,
+        1333.50236220472
+      ],
+      "missingBlocks": [],
+      "expectedBlockCount": 20,
+      "fontReport": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nBAAAAA+ArialUnicodeMS                TrueType          WinAnsi          yes yes yes     55  0\n",
+      "prototypeLink": true,
+      "sha256": "c88f6f1ac5089bb86345348bb58996e036343e527a27365fae0509faf6d335f4"
+    },
+    "pptx": {
+      "slides": 1,
+      "nativeTextFrames": 20,
+      "independentPictures": 2,
+      "textExact": true,
+      "sourceFontSizesPreserved": true,
+      "sha256": "cb1bd054c6ffcb87e739dbc5b3e471c2256207a71371695a8cd4cbf2a3a2e5f1",
+      "renderer": "LibreOffice 26.2.5.2; PowerPoint/Keynote/Google Slides not verified"
+    }
+  }
+}
