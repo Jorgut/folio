@@ -15,6 +15,34 @@
 
 Turn a brief into editorial presentations and portfolios. Start with HTML; refine or export to PPTX, PDF, Figma, or IDML.
 
+### Visual Design Library · V1.1 development preview
+
+46 original visual specimens across five independent design axes. Use the boards as a visual vocabulary, not fixed templates. Each SVG is editable at source level; the typeface board illustrates classes and width/weight treatments using system font fallbacks rather than guaranteeing exact commercial font rendering. Optical refraction is illustrative, not a physical simulation. Other computed specimens use the included generator.
+
+[Art direction workflow](references/art-direction.md) · [Design taxonomy](design/visual-taxonomy.json) · [Editable specimen assets](assets/visual-design-library/) · [Reproducible generator](scripts/generate-visual-design-library.mjs)
+
+#### 01. Design Styles (9)
+
+[![Design Styles: 9 original visual specimens](assets/visual-design-library/01-design-styles.svg)](assets/visual-design-library/01-design-styles.svg)
+
+#### 02. Typeface Classification (8)
+
+[![Typeface Classification: 8 original visual specimens](assets/visual-design-library/02-typeface-classification.svg)](assets/visual-design-library/02-typeface-classification.svg)
+
+#### 03. Typographic Techniques (8)
+
+[![Typographic Techniques: 8 original visual specimens](assets/visual-design-library/03-typographic-techniques.svg)](assets/visual-design-library/03-typographic-techniques.svg)
+
+#### 04. Generative Visual Techniques (12)
+
+[![Generative Visual Techniques: 12 original visual specimens](assets/visual-design-library/04-generative-visual-techniques.svg)](assets/visual-design-library/04-generative-visual-techniques.svg)
+
+#### 05. Composition (9)
+
+[![Composition: 9 original visual specimens](assets/visual-design-library/05-composition.svg)](assets/visual-design-library/05-composition.svg)
+
+Source-level determinism and tile clipping checked. GitHub browser rendering and exact typeface fidelity remain unverified. No third-party poster images or font binaries included.
+
 ### Verified Chinese case fragment / 2026-12-10
 
 A single TripMind editorial fragment with responsive HTML, a native editable PPTX, and independently checked PDFs. The corrected PPTX opens and edits in PowerPoint and Keynote on macOS; the Google Slides adaptation preserves all 20 source text blocks and point sizes. Its latest PDF passes two text extractors without Unicode substitution. These are bounded sample checks, not an all-platform compatibility guarantee. The reading canvas is custom portrait, not A4.
@@ -672,6 +700,14 @@ MIT · Copyright (c) 2026 Jorgut
 ![License](https://img.shields.io/github/license/Jorgut/folio?style=flat-square)
 
 把主题和素材交给 Folio，先产出杂志式 HTML，再按需导出 PPTX、PDF、Figma 或 IDML。
+
+### 视觉设计素材库 · V1.1 开发预览
+
+五个独立设计维度，共 46 个原创视觉样本。素材可作为设计语言参考，而非固定模板。SVG 源文件可编辑；字体示意使用系统回退字体，不保证指定商业字体的精确外观；光学折射为示意效果，不是物理光线追踪。其他计算图形由随库生成器实现。
+
+[01. 平面设计流派 / Design Styles（9）](assets/visual-design-library/01-design-styles.svg) · [02. 字体分类 / Typeface Classification（8）](assets/visual-design-library/02-typeface-classification.svg) · [03. 字体设计手法 / Typographic Techniques（8）](assets/visual-design-library/03-typographic-techniques.svg) · [04. 生成式视觉技术 / Generative Visual Techniques（12）](assets/visual-design-library/04-generative-visual-techniques.svg) · [05. 构图方法 / Composition（9）](assets/visual-design-library/05-composition.svg)
+
+[完整视觉图板（上方英文部分）](#visual-design-library--v11-development-preview) · [生成器](scripts/generate-visual-design-library.mjs) · [艺术指导](references/art-direction.md)
 
 ### 已验证中文案例片段 / 2026-12-10
 
