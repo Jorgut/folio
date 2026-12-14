@@ -31,6 +31,8 @@ Turn a brief into editorial presentations and portfolios. Start with HTML; refin
 
 #### 03. Typographic Techniques (8)
 
+Original specimen layout: two columns, 4:3 landscape artwork. The original SVG geometry is retained without stretching.
+
 [![Typographic Techniques: 8 original visual specimens](assets/visual-design-library/03-typographic-techniques.svg)](assets/visual-design-library/03-typographic-techniques.svg)
 
 #### 04. Generative Visual Techniques (12)
@@ -39,9 +41,11 @@ Turn a brief into editorial presentations and portfolios. Start with HTML; refin
 
 #### 05. Composition (9)
 
+Original specimen layout: three columns, 3:4 portrait artwork. The original SVG geometry is retained without stretching.
+
 [![Composition: 9 original visual specimens](assets/visual-design-library/05-composition.svg)](assets/visual-design-library/05-composition.svg)
 
-Source-level determinism and tile clipping checked. GitHub browser rendering and exact typeface fidelity remain unverified. No third-party poster images or font binaries included.
+Source-level geometry, aspect ratios and deterministic specimen generation checked. GitHub browser rendering and exact typeface fidelity remain unverified. No third-party poster images or font binaries included.
 
 ### Verified Chinese case fragment / 2026-12-10
 
