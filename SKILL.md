@@ -1,6 +1,6 @@
 ---
 name: folio
-description: Design content-led editorial pages, portfolios and presentations from articles, copy and images. Match reusable layouts to the material or create an original composition when no suitable layout fits, with editable outputs and format-specific QA.
+description: Design editorial pages, portfolios, presentations, and concept-led posters or key visuals from briefs, copy and images. Match reusable layouts to the material or create an original composition when no suitable layout fits, with editable outputs and format-specific QA.
 metadata:
   version: "1.0.17"
 ---
@@ -14,6 +14,10 @@ Turn supplied content and images into an appropriate publication or presentation
 Once Folio is established for a task, follow-up revisions in the same conversation do not require another `/folio`, `$folio` or explicit skill mention. Continue the accepted workflow while that context remains available. Preserve the accepted publication brief, geometry, assets, reading direction and delivery requirements; ask only about changed or genuinely missing constraints. Edit affected regions/pages and run proportionate regression checks rather than restarting the whole publication.
 
 For another article or destination in the same conversation, reuse only the specifications the user explicitly carries forward or that clearly belong to the same series; resolve any consequential ambiguity. Do not apply Folio to unrelated work simply because it was invoked earlier. After a new session or lost context, recover the existing project brief/state before asking the user to repeat it. Do not claim host-level automatic activation or persistent memory: the skill guides behavior when available, while host loading and update hooks are separate mechanisms. Revision of a published artifact does not authorize republishing it. Update checks are not required for every revision, page or export.
+
+## Route by Design Intent
+
+Keep the existing content-led workflow for articles, portfolios and presentations. For concept-led posters, covers and key visuals, use [Art Direction](references/art-direction.md) and the independent axes in `design/visual-taxonomy.json`. Choose a concept and one purposeful visual mechanism before production; preserve exact copy and agreed geometry. Distinguish vector composition, computed generative geometry and image-generation imagery. Do not require publication body columns for a single-surface poster. For mixed projects, retain content constraints and apply concept-led work only to relevant pages. For concept exploration, compare distinct mechanisms, retain editable sources, and review actual renders before approval. The new path does not replace the existing editorial/export QA or authorize publishing.
 
 ## Start With the Material
 
