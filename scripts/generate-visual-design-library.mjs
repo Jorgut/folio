@@ -2,6 +2,7 @@
 import {mkdirSync,writeFileSync} from 'node:fs';
 import {join} from 'node:path';
 import {restoredBoards} from './visual-library-original-specimens.mjs';
+import {orientationBoards} from './visual-library-orientations.mjs';
 function buildAtlas(){
 const ink="#161719",paper="#f5f3ed",muted="#62635f",blue="#273cb9",red="#d63e31";
 const e=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
@@ -58,7 +59,7 @@ const sets=[["01","Design Styles","Design movements and working visual languages
 const filenames=["01-design-styles.svg","02-typeface-classification.svg","03-typographic-techniques.svg","04-generative-visual-techniques.svg","05-composition.svg"];
 const files={};
 for(let k=0;k<sets.length;k++){if(k===2||k===4)continue;let [num,title,subtitle,items]=sets[k];const W=1080,H=155+Math.ceil(items.length/3)*267+30;let s=R(0,0,W,H,"#e9e8e2")+T(36,40,"FOLIO / VISUAL DESIGN LIBRARY",15,muted,mono,400)+T(36,96,title,43,ink,gro,700)+T(36,126,subtitle,17,muted)+T(1000,40,num,21,ink,mono);for(let i=0;i<items.length;i++){let [name,desc,art]=items[i],x=36+i%3*348,y=155+Math.floor(i/3)*267;s+=group(art,x,y)+T(x,y+224,name,19,ink,gro,700)+T(x,y+247,desc,13,muted,gro)}files[filenames[k]]=`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${e(title)}"><title>${e(title)}</title>${s}</svg>\n`}
-Object.assign(files,restoredBoards().files);
+Object.assign(files,restoredBoards().files,orientationBoards().files);
 return {files,counts:sets.map(([num,title,subtitle,items])=>({num,title,count:items.length,labels:items.map(x=>x[0])}))};
 }
 const out=process.argv[2]||'assets/visual-design-library';
