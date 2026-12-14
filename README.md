@@ -17,7 +17,7 @@ Turn a brief into editorial presentations and portfolios. Start with HTML; refin
 
 ### Visual Design Library · V1.1 development preview
 
-46 original visual specimens across five independent design axes. Use the boards as a visual vocabulary, not fixed templates. Each SVG is editable at source level; the typeface board illustrates classes and width/weight treatments using system font fallbacks rather than guaranteeing exact commercial font rendering. Optical refraction is illustrative, not a physical simulation. Other computed specimens use the included generator.
+46 original visual specimens across five independent design axes, plus 17 independently composed orientation adaptations (63 specimens total). Use the boards as a visual vocabulary, not fixed templates. Each SVG is editable at source level; the typeface board illustrates classes and width/weight treatments using system font fallbacks rather than guaranteeing exact commercial font rendering. Optical refraction is illustrative, not a physical simulation. Other computed specimens use the included generator.
 
 [Art direction workflow](references/art-direction.md) · [Design taxonomy](design/visual-taxonomy.json) · [Editable specimen assets](assets/visual-design-library/) · [Reproducible generator](scripts/generate-visual-design-library.mjs)
 
@@ -35,6 +35,13 @@ Original specimen layout: two columns, 4:3 landscape artwork. The original SVG g
 
 [![Typographic Techniques: 8 original visual specimens](assets/visual-design-library/03-typographic-techniques.svg)](assets/visual-design-library/03-typographic-techniques.svg)
 
+<details>
+<summary>Portrait / 3:4 · 8 adapted typographic specimens</summary>
+
+[![Portrait / 3:4 · 8 adapted typographic specimens](assets/visual-design-library/03-typographic-techniques-portrait.svg)](assets/visual-design-library/03-typographic-techniques-portrait.svg)
+
+</details>
+
 #### 04. Generative Visual Techniques (12)
 
 [![Generative Visual Techniques: 12 original visual specimens](assets/visual-design-library/04-generative-visual-techniques.svg)](assets/visual-design-library/04-generative-visual-techniques.svg)
@@ -44,6 +51,13 @@ Original specimen layout: two columns, 4:3 landscape artwork. The original SVG g
 Original specimen layout: three columns, 3:4 portrait artwork. The original SVG geometry is retained without stretching.
 
 [![Composition: 9 original visual specimens](assets/visual-design-library/05-composition.svg)](assets/visual-design-library/05-composition.svg)
+
+<details>
+<summary>Landscape / 4:3 · 9 adapted composition specimens</summary>
+
+[![Landscape / 4:3 · 9 adapted composition specimens](assets/visual-design-library/05-composition-landscape.svg)](assets/visual-design-library/05-composition-landscape.svg)
+
+</details>
 
 Source-level geometry, aspect ratios and deterministic specimen generation checked. GitHub browser rendering and exact typeface fidelity remain unverified. No third-party poster images or font binaries included.
 
@@ -707,7 +721,7 @@ MIT · Copyright (c) 2026 Jorgut
 
 ### 视觉设计素材库 · V1.1 开发预览
 
-五个独立设计维度，共 46 个原创视觉样本。素材可作为设计语言参考，而非固定模板。SVG 源文件可编辑；字体示意使用系统回退字体，不保证指定商业字体的精确外观；光学折射为示意效果，不是物理光线追踪。其他计算图形由随库生成器实现。
+五个独立设计维度，共 46 个原创视觉样本，另有 17 个横竖版适配样本（共 63 个）。素材可作为设计语言参考，而非固定模板。SVG 源文件可编辑；字体示意使用系统回退字体，不保证指定商业字体的精确外观；光学折射为示意效果，不是物理光线追踪。其他计算图形由随库生成器实现。
 
 [01. 平面设计流派 / Design Styles（9）](assets/visual-design-library/01-design-styles.svg) · [02. 字体分类 / Typeface Classification（8）](assets/visual-design-library/02-typeface-classification.svg) · [03. 字体设计手法 / Typographic Techniques（8）](assets/visual-design-library/03-typographic-techniques.svg) · [04. 生成式视觉技术 / Generative Visual Techniques（12）](assets/visual-design-library/04-generative-visual-techniques.svg) · [05. 构图方法 / Composition（9）](assets/visual-design-library/05-composition.svg)
 
