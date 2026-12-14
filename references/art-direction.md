@@ -6,6 +6,9 @@ Content-led is the existing publication workflow: preserve supplied copy, page j
 ## Design receipt
 Record purpose, audience, exact text, canvas and units, hard constraints, concept sentence, one visual mechanism, style family, font roles and fallback, geometry, palette/material, generation route, source/rights, intended editable output and acceptance evidence. For exploration choose a few distinct concepts, not cosmetic variants. User-delegated choices remain provisional until accepted. For AI Workshop, portrait 900x1200 is a provisional common benchmark; only visible text AI Workshop, no slogans, logos, CTA or decorative arrows.
 
+## Orientation adaptation
+Treat portrait and landscape as separate composition contracts, not resize presets. Record width, height, aspect ratio, safe frame, anchors, type scale, focal point and permitted crop for each. Preserve the approved original and semantic intent; independently reflow or reposition elements for the alternate canvas. Maintain glyph proportions, circle geometry, and legibility; never use nonuniform stretching. Use 4:3 landscape and 3:4 portrait as the current visual-library teaching pairs, not mandatory project dimensions; 16:9, 9:16, print trim and other ratios require their own brief. Do not export unrequested orientations in production. For reusable reference libraries, explicitly identify orientation variants, link to both, and check ratio, intended crop, text bounds and actual rendered appearance separately. A source-level ratio pass is not visual acceptance.
+
 ## Production routes
 - Vector composition: exact typography, modular geometry, repeatable layout; preserve text and shapes.
 - Creative coding: specify mathematical field, bounds, sampling, seed if stochastic, algorithm and version; save source and deterministic output.
