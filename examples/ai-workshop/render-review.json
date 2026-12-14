@@ -1,0 +1,170 @@
+{
+  "scope": "Actual CairoSVG rasterization in isolated local environment, 900x1200 PNG per case, local renderer replica matched committed gallery by FNV-1a and length. These are not browser screenshots or target-app validations. Chromium file navigation blocked by administrator; no bypass attempted. System font fallback differs from declared concepts. Review was at contact-sheet scale; full-size aesthetic approval pending.",
+  "results": [
+    {
+      "id": "P01",
+      "fnv1a": "cde11ad3",
+      "length": 422,
+      "titleInkBoundsLTRB": [
+        75,
+        130,
+        512,
+        413
+      ],
+      "insideCanvas": true,
+      "critique": "Clean but too empty; establish grid intent and choose actual neo-grotesque font instead of relying on generic fallback."
+    },
+    {
+      "id": "P02",
+      "fnv1a": "79b77354",
+      "length": 50762,
+      "titleInkBoundsLTRB": [
+        75,
+        115,
+        456,
+        172
+      ],
+      "insideCanvas": true,
+      "critique": "Strong computed wireframe; reconsider title scale and placement to integrate the form."
+    },
+    {
+      "id": "P03",
+      "fnv1a": "ac69ab08",
+      "length": 423,
+      "titleInkBoundsLTRB": [
+        48,
+        236,
+        813,
+        920
+      ],
+      "insideCanvas": true,
+      "critique": "Clear type hierarchy; I glyph fallback is slab-like, not intended neo-grotesque; correct font selection and optical alignment."
+    },
+    {
+      "id": "P04",
+      "fnv1a": "164aedd6",
+      "length": 9020,
+      "titleInkBoundsLTRB": [
+        74,
+        105,
+        471,
+        171
+      ],
+      "insideCanvas": true,
+      "critique": "Legible gold contour field; concept reads as an abstract orbital disk, not physical gravitational simulation."
+    },
+    {
+      "id": "P05",
+      "fnv1a": "5a5ba873",
+      "length": 33339,
+      "titleInkBoundsLTRB": [
+        74,
+        117,
+        453,
+        180
+      ],
+      "insideCanvas": true,
+      "critique": "Recognizable point-cloud silhouette; shoulder sampling ends at a flat edge and needs intentional crop or completion."
+    },
+    {
+      "id": "P06",
+      "fnv1a": "01879c84",
+      "length": 632,
+      "titleInkBoundsLTRB": [
+        74,
+        105,
+        471,
+        171
+      ],
+      "insideCanvas": true,
+      "critique": "Portal planes are readable, but no architectural AI letterforms; fails original spatial typography intent."
+    },
+    {
+      "id": "P07",
+      "fnv1a": "3be1a006",
+      "length": 726,
+      "titleInkBoundsLTRB": [
+        74,
+        105,
+        471,
+        171
+      ],
+      "insideCanvas": true,
+      "critique": "Two soft gradient fields are visually clear but generic; latent-space relationship is conceptual, not computed."
+    },
+    {
+      "id": "P08",
+      "fnv1a": "4d08bcb4",
+      "length": 20597,
+      "titleInkBoundsLTRB": [
+        74,
+        106,
+        465,
+        170
+      ],
+      "insideCanvas": true,
+      "critique": "Disk contains dense interference lines; check small-screen aliasing and integrate typography."
+    },
+    {
+      "id": "P09",
+      "fnv1a": "2104ae00",
+      "length": 50548,
+      "titleInkBoundsLTRB": [
+        75,
+        110,
+        456,
+        167
+      ],
+      "insideCanvas": true,
+      "critique": "Computed density grid works, but no true ASCII characters because the only-visible-copy requirement was prioritized; describe as cell-density proxy."
+    },
+    {
+      "id": "P10",
+      "fnv1a": "3b20ce62",
+      "length": 886,
+      "titleInkBoundsLTRB": [
+        74,
+        102,
+        517,
+        172
+      ],
+      "insideCanvas": true,
+      "critique": "Optical ring is illustrative rather than refraction; needs stronger physical/material study if claimed."
+    },
+    {
+      "id": "P11",
+      "fnv1a": "5acee1a2",
+      "length": 393,
+      "titleInkBoundsLTRB": [
+        74,
+        106,
+        465,
+        170
+      ],
+      "insideCanvas": true,
+      "critique": "Restrained one-disk composition; motif is too generic to establish AI-specific identity."
+    },
+    {
+      "id": "P12",
+      "fnv1a": "abddcd3e",
+      "length": 18094,
+      "titleInkBoundsLTRB": [
+        74,
+        106,
+        465,
+        170
+      ],
+      "insideCanvas": true,
+      "critique": "Modular system is deterministic but too similar in silhouette to P09; differentiate geometry and layout."
+    }
+  ],
+  "summary": {
+    "staticAssertionsPassed": 72,
+    "renderedCases": 12,
+    "titleBoundsPassed": 12,
+    "releaseApproved": false,
+    "fullRegression": "not run; local Git clone DNS blocked",
+    "nativeAppImport": "not run",
+    "visualApproval": "not granted; first exploratory iteration only"
+  }
+}
