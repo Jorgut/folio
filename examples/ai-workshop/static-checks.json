@@ -1,0 +1,149 @@
+{
+  "scope": "Executed in JS isolate before commit; Node CLI, browser render, and visual review not verified",
+  "results": [
+    {
+      "id": "P01",
+      "checks": {
+        "copy": true,
+        "deterministic": true,
+        "dimensions": true,
+        "editable": true,
+        "finite": true,
+        "unique": true
+      },
+      "pass": true
+    },
+    {
+      "id": "P02",
+      "checks": {
+        "copy": true,
+        "deterministic": true,
+        "dimensions": true,
+        "editable": true,
+        "finite": true,
+        "unique": true
+      },
+      "pass": true
+    },
+    {
+      "id": "P03",
+      "checks": {
+        "copy": true,
+        "deterministic": true,
+        "dimensions": true,
+        "editable": true,
+        "finite": true,
+        "unique": true
+      },
+      "pass": true
+    },
+    {
+      "id": "P04",
+      "checks": {
+        "copy": true,
+        "deterministic": true,
+        "dimensions": true,
+        "editable": true,
+        "finite": true,
+        "unique": true
+      },
+      "pass": true
+    },
+    {
+      "id": "P05",
+      "checks": {
+        "copy": true,
+        "deterministic": true,
+        "dimensions": true,
+        "editable": true,
+        "finite": true,
+        "unique": true
+      },
+      "pass": true
+    },
+    {
+      "id": "P06",
+      "checks": {
+        "copy": true,
+        "deterministic": true,
+        "dimensions": true,
+        "editable": true,
+        "finite": true,
+        "unique": true
+      },
+      "pass": true
+    },
+    {
+      "id": "P07",
+      "checks": {
+        "copy": true,
+        "deterministic": true,
+        "dimensions": true,
+        "editable": true,
+        "finite": true,
+        "unique": true
+      },
+      "pass": true
+    },
+    {
+      "id": "P08",
+      "checks": {
+        "copy": true,
+        "deterministic": true,
+        "dimensions": true,
+        "editable": true,
+        "finite": true,
+        "unique": true
+      },
+      "pass": true
+    },
+    {
+      "id": "P09",
+      "checks": {
+        "copy": true,
+        "deterministic": true,
+        "dimensions": true,
+        "editable": true,
+        "finite": true,
+        "unique": true
+      },
+      "pass": true
+    },
+    {
+      "id": "P10",
+      "checks": {
+        "copy": true,
+        "deterministic": true,
+        "dimensions": true,
+        "editable": true,
+        "finite": true,
+        "unique": true
+      },
+      "pass": true
+    },
+    {
+      "id": "P11",
+      "checks": {
+        "copy": true,
+        "deterministic": true,
+        "dimensions": true,
+        "editable": true,
+        "finite": true,
+        "unique": true
+      },
+      "pass": true
+    },
+    {
+      "id": "P12",
+      "checks": {
+        "copy": true,
+        "deterministic": true,
+        "dimensions": true,
+        "editable": true,
+        "finite": true,
+        "unique": true
+      },
+      "pass": true
+    }
+  ]
+}
