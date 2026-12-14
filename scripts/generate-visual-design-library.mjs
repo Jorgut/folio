@@ -1,6 +1,7 @@
 // Original Folio visual reference boards. MIT. No external assets or packages.
 import {mkdirSync,writeFileSync} from 'node:fs';
 import {join} from 'node:path';
+import {restoredBoards} from './visual-library-original-specimens.mjs';
 function buildAtlas(){
 const ink="#161719",paper="#f5f3ed",muted="#62635f",blue="#273cb9",red="#d63e31";
 const e=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
@@ -36,16 +37,7 @@ const face=[
 ["Extended","Width treatment","Eurostile, Arial, sans-serif",700,'textLength="275" lengthAdjust="spacingAndGlyphs"'],
 ["Ultra-light","Weight treatment","Helvetica Neue, Arial, sans-serif",200,""]
 ].map(([name,desc,f,w,a])=>[name,desc,tile(paper,T(22,77,"Aa",62,ink,f,w)+T(22,138,"AI Workshop",34,ink,f,w,a))]);
-const treatment=[
-["Oversized Typography","Scale as the image",tile(ink,T(-9,165,"AI",216,paper,gro,900))],
-["Scale Contrast","Dominant + subordinate",tile(ink,stack(25,105,99,paper))],
-["Typographic Repetition","Rhythm / recurrence",tile(ink,Array.from({length:4},(_,i)=>T(30+i*23,48+i*41,"AI",47,"none",gro,700,`stroke="${paper}" stroke-width=".8"`)).join(""))],
-["Deconstructed Typography","Segmented glyph",tile(ink,T(33,147,"AI",165,paper,gro,800)+R(0,81,320,9,ink)+R(0,117,320,6,ink))],
-["Outline Typography","Stroke-only form",tile(ink,T(48,149,"AI",161,"none",gro,700,`stroke="${paper}" stroke-width="1.5"`))],
-["Asymmetric Typography","Displaced anchors",tile(ink,T(27,106,"A",117,paper,gro,800)+T(143,162,"I",117,"#a5a8a4",gro,800)+T(24,172,"Workshop",17,paper))],
-["Custom Letterform","Constructed vector glyph",tile(ink,`<path d="M29 148L86 32H111L165 148H132L119 119H77L64 148ZM87 95H109L98 67Z" fill="${paper}" fill-rule="evenodd"/>`+R(182,32,25,116,paper)+T(29,178,"Workshop",21,paper))],
-["Variable Typography","Weight axis illustration",tile(ink,[200,400,600,800,900].map((w,i)=>T(20+i*56,126,"A",59,paper,gro,w)).join("")+T(20,173,"wght 200–900",15,paper,mono))]
-];
+const treatment=[["Oversized Typography"],["Scale Contrast"],["Typographic Repetition"],["Deconstructed Typography"],["Outline Typography"],["Asymmetric Typography"],["Custom Letterform"],["Variable Typography"]];
 const mechanism=[];
 function add(name,desc,art,bg=ink){mechanism.push([name,desc,tile(bg,art)])}
 let a="";
@@ -61,21 +53,12 @@ a=`<defs><linearGradient id="optic"><stop stop-color="#25395b"/><stop offset=".4
 a="";for(let j=0;j<19;j++){let pts=[];for(let i=0;i<=100;i++){let t=i*Math.PI*2/100,r=12+j*4.3+6*Math.sin(t*3+j*.16);pts.push([160+r*Math.cos(t)*1.45,100+r*Math.sin(t)*.94])}a+=P(pts,paper,.8)}add("Isoline / Contour Mapping","Nested polar levels",a);
 const seeds=Array.from({length:15},(_,i)=>[20+(i*73)%280,12+(i*47)%174]);a="";const nearest=(x,y)=>{let k=0,b=Infinity;seeds.forEach(([X,Y],i)=>{let d=(x-X)**2+(y-Y)**2;if(d<b){k=i;b=d}});return k};for(let y=0;y<200;y+=3)for(let x=0;x<320;x+=3){let k=nearest(x,y);if(k!==nearest(x+3,y)||k!==nearest(x,y+3))a+=R(x,y,3,3,ink)}for(const [x,y]of seeds)a+=C(x,y,2,red);add("Voronoi Diagram","Nearest-site partition",a,paper);
 a="";function recur(x,y,len,ang,depth){if(!depth)return;let X=x+len*Math.cos(ang),Y=y+len*Math.sin(ang);a+=L(x,y,X,Y,paper,depth*.45);recur(X,Y,len*.7,ang-.48,depth-1);recur(X,Y,len*.7,ang+.48,depth-1)}recur(160,187,48,-Math.PI/2,7);add("Recursive Geometry","Binary branching / depth 7",a);
-const cp=[
-["Asymmetric","Unequal visual weights",R(23,22,126,13,ink)+R(23,44,85,5,muted)+C(218,116,58,ink)],
-["Centered","Shared central axis",R(94,20,132,10,ink)+C(160,104,52,ink)+R(118,175,84,5,muted)],
-["Modular Grid","Repeating cells",Array.from({length:12},(_,i)=>R(35+(i%4)*65,22+Math.floor(i/4)*54,57,46,i%3===0?ink:"#bbbcb6")).join("")],
-["Negative Space","Deliberate empty area",R(23,22,90,8,ink)+C(265,155,21,ink)],
-["Full Bleed","Image extends to trim",C(255,120,147,ink)+R(20,20,76,9,muted)],
-["Diagonal","Rotated visual axis",`<g transform="rotate(-25 160 100)">${R(40,73,240,45,ink)}${R(40,56,100,7,muted)}</g>`],
-["Off-Center","Displaced focal point",R(23,25,100,8,ink)+C(204,78,49,ink)],
-["Golden Ratio","Successive 1:φ partitions",R(42,27,236,146,"#deded7")+R(42,27,146,146,ink)+R(188,27,90,90,"#7d807a")+R(188,117,56,56,"#aaaca6")+R(244,117,34,34,ink)],
-["Typographic Only","Type is the subject",stack(25,108,100)]
-].map(([x,y,z])=>[x,y,tile(paper,z)]);
+const cp=[["Asymmetric"],["Centered"],["Modular Grid"],["Negative Space"],["Full Bleed"],["Diagonal"],["Off-Center"],["Golden Ratio"],["Typographic Only"]];
 const sets=[["01","Design Styles","Design movements and working visual languages",style],["02","Typeface Classification","Five classes and three width/weight treatments; system fallback specimens",face],["03","Typographic Techniques","Eight independent ways of shaping a typographic composition",treatment],["04","Generative Visual Techniques","Computed graphics and clearly identified illustrative techniques",mechanism],["05","Composition","Nine spatial organization studies",cp]];
 const filenames=["01-design-styles.svg","02-typeface-classification.svg","03-typographic-techniques.svg","04-generative-visual-techniques.svg","05-composition.svg"];
 const files={};
-for(let k=0;k<sets.length;k++){let [num,title,subtitle,items]=sets[k];const W=1080,H=155+Math.ceil(items.length/3)*267+30;let s=R(0,0,W,H,"#e9e8e2")+T(36,40,"FOLIO / VISUAL DESIGN LIBRARY",15,muted,mono,400)+T(36,96,title,43,ink,gro,700)+T(36,126,subtitle,17,muted)+T(1000,40,num,21,ink,mono);for(let i=0;i<items.length;i++){let [name,desc,art]=items[i],x=36+i%3*348,y=155+Math.floor(i/3)*267;s+=group(art,x,y)+T(x,y+224,name,19,ink,gro,700)+T(x,y+247,desc,13,muted,gro)}files[filenames[k]]=`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${e(title)}"><title>${e(title)}</title>${s}</svg>\n`}
+for(let k=0;k<sets.length;k++){if(k===2||k===4)continue;let [num,title,subtitle,items]=sets[k];const W=1080,H=155+Math.ceil(items.length/3)*267+30;let s=R(0,0,W,H,"#e9e8e2")+T(36,40,"FOLIO / VISUAL DESIGN LIBRARY",15,muted,mono,400)+T(36,96,title,43,ink,gro,700)+T(36,126,subtitle,17,muted)+T(1000,40,num,21,ink,mono);for(let i=0;i<items.length;i++){let [name,desc,art]=items[i],x=36+i%3*348,y=155+Math.floor(i/3)*267;s+=group(art,x,y)+T(x,y+224,name,19,ink,gro,700)+T(x,y+247,desc,13,muted,gro)}files[filenames[k]]=`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${e(title)}"><title>${e(title)}</title>${s}</svg>\n`}
+Object.assign(files,restoredBoards().files);
 return {files,counts:sets.map(([num,title,subtitle,items])=>({num,title,count:items.length,labels:items.map(x=>x[0])}))};
 }
 const out=process.argv[2]||'assets/visual-design-library';
