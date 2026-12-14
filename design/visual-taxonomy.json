@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "axes": {
+    "style": [
+      "Swiss modernism",
+      "Bauhaus",
+      "Minimalism",
+      "Neo-brutalism",
+      "New Wave typography",
+      "Editorial modernism",
+      "Retro-futurism",
+      "Japanese modernism",
+      "Computational design"
+    ],
+    "typeClass": [
+      "neo-grotesque sans",
+      "geometric sans",
+      "humanist sans",
+      "modern serif",
+      "monospace"
+    ],
+    "typeTreatment": [
+      "condensed",
+      "extended",
+      "ultralight",
+      "oversized",
+      "outline",
+      "cropped",
+      "repetition",
+      "deconstructed",
+      "custom letterform",
+      "variable axes"
+    ],
+    "composition": [
+      "asymmetric grid",
+      "centered",
+      "modular grid",
+      "negative space",
+      "full bleed",
+      "diagonal",
+      "off-center",
+      "type-only"
+    ],
+    "color": [
+      "achromatic",
+      "monochromatic",
+      "duotone",
+      "spot color",
+      "gradient mesh"
+    ],
+    "material": [
+      "matte",
+      "frosted glass",
+      "anodized metal",
+      "film grain"
+    ],
+    "optics": [
+      "refraction",
+      "iridescence",
+      "chromatic aberration",
+      "moire",
+      "volumetric light"
+    ],
+    "mechanism": [
+      "parametric surface",
+      "flow field",
+      "point cloud",
+      "signed distance field",
+      "reaction diffusion",
+      "ASCII art",
+      "halftone",
+      "contours",
+      "Voronoi",
+      "recursive geometry",
+      "vector letterforms",
+      "modular pixels"
+    ]
+  },
+  "rules": [
+    "Axes are independent; select only what the concept requires.",
+    "A style family is not a generation algorithm.",
+    "Typeface widths and weights are treatments, not historical classes.",
+    "Record intended treatment and actual rendered font.",
+    "An image-generation simulation is not algorithmic evidence."
+  ],
+  "source": "references/art-direction.md"
+}
