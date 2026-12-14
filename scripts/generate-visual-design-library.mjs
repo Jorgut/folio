@@ -11,7 +11,7 @@ const L=(x,y,X,Y,c=ink,w=1)=>`<path d="M${n(x)} ${n(y)}L${n(X)} ${n(Y)}" fill="n
 const P=(a,c=ink,w=1,fill="none")=>`<polyline points="${a.map(([x,y])=>n(x)+","+n(y)).join(" ")}" fill="${fill}" stroke="${c}" stroke-width="${w}"/>`;
 const T=(x,y,s,size=20,c=ink,f="Arial, Helvetica, sans-serif",weight=400,extra="")=>`<text x="${x}" y="${y}" font-size="${size}" font-family="${e(f)}" font-weight="${weight}" fill="${c}" ${extra}>${e(s)}</text>`;
 const ellipse=(x,y,rx,ry,c,w=1,angle=0)=>`<ellipse cx="${n(x)}" cy="${n(y)}" rx="${n(rx)}" ry="${n(ry)}" fill="none" stroke="${c}" stroke-width="${w}" transform="rotate(${angle} ${n(x)} ${n(y)})"/>`;
-const group=(s,x,y)=>`<g transform="translate(${x} ${y})">${s}</g>`;
+const group=(s,x,y)=>`<svg x="${x}" y="${y}" width="320" height="200" viewBox="0 0 320 200" overflow="hidden">${s}</svg>`;
 const geom="Futura, Century Gothic, Arial, sans-serif",gro="Helvetica Neue, Arial, sans-serif",mono="IBM Plex Mono, Courier New, monospace",serif="Bodoni MT, Didot, Georgia, serif";
 const stack=(x,y,size,c=ink,f=gro)=>T(x,y,"AI",size,c,f,700)+T(x,y+size*.58,"Workshop",size*.42,c,f,400);
 const tile=(bg,s)=>R(0,0,320,200,bg)+s;
